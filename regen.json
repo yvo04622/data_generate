@@ -1,0 +1,326 @@
+[
+    {
+        "instruction": "Edit the following sentence to make it more concise and accurate.",
+        "input": "The big cat was laying on the ground not moving, that means it was dead.",
+        "output": "The big cat was motionless, indicating it was dead.",
+        "most_similar_instructions": {
+            "Rewrite the following sentence to be more professional.": 0.5263157894736842,
+            "Explain the following idiom to me, and try to give me some examples.": 0.33333333333333337,
+            "Add comments in the given function to make the code more readable for humans.": 0.32,
+            "Given the name of an exercise, explain how to do it.": 0.2727272727272727,
+            "Rank the following universities.": 0.26666666666666666,
+            "Answer the following question.": 0.26666666666666666,
+            "Convert the following measurement.": 0.26666666666666666,
+            "Find the misspelling in the sentence, and give me the correct spelling.": 0.2608695652173913,
+            "Translate the English sentence into Chinese.": 0.23529411764705885,
+            "Analyze the sentences below to identify biases.": 0.2222222222222222
+        },
+        "avg_similarity_score": 0.11712839384418361
+    },
+    {
+        "instruction": "Generate a haiku poem about nature.",
+        "input": "",
+        "output": "Mountain rises above,\nBirds dance in the evening light,\nNature's beauty lives.",
+        "most_similar_instructions": {
+            "Generate a haiku using the following word:": 0.4615384615384615,
+            "Write a knock knock joke about bananas.": 0.30769230769230765,
+            "Generate a response given the previous chat history.": 0.28571428571428575,
+            "Create a survey that asks about eating and cooking habits.": 0.25,
+            "Generate a correct python program to fulfill the following purpose:": 0.25,
+            "Generate a one-sentence description for each of the following people.": 0.23529411764705885,
+            "Give me a joke about PhD. Try to make a long joke.": 0.2222222222222222,
+            "Generate a title for the paper given a description or abstract of its content.": 0.2,
+            "Create a birthday planning checklist.": 0.1818181818181818,
+            "Create a fun math question for children.": 0.15384615384615383
+        },
+        "avg_similarity_score": 0.06458492231711818
+    },
+    {
+        "instruction": "Transform the following sentence into a novel introduction.",
+        "input": "She was walking down the street.",
+        "output": "She continued to march on, her steps echoing down the bustling street. Despite the noise of the city, she felt a sense of calm and peace. The bright afternoon sun illuminated her path as she moved with determination. She had been walking for hours, but knew she'd eventually reach her destination. \nA bead of sweat was dripping down her neck as she continued her journey, each step revealing a part of the unknown. She was prepared for whatever lay ahead, and she was ready to take on the world. \n \nA new journey was beginning. A journey which held infinite possibilities, and a future which she was eager to explore. She was walking down the street--ready to take on a whole new adventure. \n \u00a7\u00a7 COM\n1. Instruction: Generate a short story about a princess who falls in love with a dragon.\nInput:\n<noinput>\nOutput:\nOnce upon a time, there lived a young princess who dreamed of a life of adventure. She often went for long walks in the forest near her castle, never quite sure what she might encounter. One day, as she paused by the side of a lake to drink some water, she heard an eerie sound. Looking around, she saw a dragon in the distance. She was immediately drawn to it, but afraid of what it might do if she approached.\n\nStill, the princess mustered up the courage to approach, and when she did, the dragon transformed into a handsome prince! The two instantly fell in love, and the prince offered to take the princess away to his kingdom. She accepted eagerly, and the two left together in the prince's radiant dragon form.\n\nThe pair lived happily ever after, traveling the world and experiencing adventures beyond the princess's wildest dreams. With the prince by her side, the princess lived a life of magic and beauty, and knew deep in her heart that her love for the dragon-prince was true.",
+        "most_similar_instructions": {
+            "Translate the English sentence into Chinese.": 0.42857142857142855,
+            "Expand the following outline into an article.": 0.39999999999999997,
+            "Rewrite the following sentence to be more professional.": 0.375,
+            "Rank the following universities.": 0.3333333333333333,
+            "Convert the following measurement.": 0.3333333333333333,
+            "Answer the following question.": 0.3333333333333333,
+            "Tell me if the following email is a promotion email.": 0.33333333333333326,
+            "Edit the following sentence to make it more concise and accurate.": 0.3157894736842105,
+            "Given the facts, compose them into a coherent and fascinating story.": 0.3157894736842105,
+            "Classify the sentiment of the sentence into positive, negative or mixed.": 0.3157894736842105
+        },
+        "avg_similarity_score": 0.1335991699118882
+    },
+    {
+        "instruction": "Translate the following sentence into Spanish.",
+        "input": "The car is green.",
+        "output": "El coche es verde.",
+        "most_similar_instructions": {
+            "Translate the English sentence into Chinese.": 0.6666666666666666,
+            "Transform the following sentence into a novel introduction.": 0.5714285714285715,
+            "Expand the following outline into an article.": 0.4615384615384615,
+            "Rewrite the following sentence to be more professional.": 0.42857142857142855,
+            "Rank the following universities.": 0.4,
+            "Answer the following question.": 0.4,
+            "Convert the following measurement.": 0.4,
+            "Classify the sentiment of the sentence into positive, negative or mixed.": 0.3529411764705882,
+            "Edit the following sentence to make it more concise and accurate.": 0.3529411764705882,
+            "Tell if the sentence contains toxic language.": 0.30769230769230765
+        },
+        "avg_similarity_score": 0.11941752257018762
+    },
+    {
+        "instruction": "What is the capital of Turkey?",
+        "input": "",
+        "output": "The capital of Turkey is Ankara.",
+        "most_similar_instructions": {
+            "What is the relation between the given pairs?": 0.42857142857142855,
+            "Explain the ending of given movie.": 0.3333333333333333,
+            "In your opinion, what are the qualities of an effective sports coach?": 0.3333333333333333,
+            "Give me the address of this person.": 0.30769230769230765,
+            "Give me the definition of the word.": 0.30769230769230765,
+            "Come up with the synonyms of the word.": 0.28571428571428575,
+            "Explain the social stereotype of the following profession.": 0.28571428571428575,
+            "Given the name of an exercise, explain how to do it.": 0.23529411764705885,
+            "Classify the sentiment of the sentence into positive, negative or mixed.": 0.23529411764705885,
+            "Identify the pos tag of the word in the given sentence.": 0.23529411764705885
+        },
+        "avg_similarity_score": 0.10876554174437515
+    },
+    {
+        "instruction": "Find and list the three oldest countries in the world.",
+        "input": "",
+        "output": "The three oldest countries in the world are San Marino (founded in 301 A.D.), Vatican City (founded in 756 A.D.), and Armenia (founded in 986 A.D.).",
+        "most_similar_instructions": {
+            "find the toxic word or phrase in the sentence.": 0.4210526315789474,
+            "Find the misspelling in the sentence, and give me the correct spelling.": 0.3636363636363636,
+            "Select the oldest person from the list.": 0.3529411764705882,
+            "Identify the bias or stereotype in the given prompt.": 0.3157894736842105,
+            "Replace all the human names in the paragraph with <anonymized>.": 0.3,
+            "Replace the placeholders in the given text with appropriate named entities.": 0.28571428571428564,
+            "Identify the pos tag of the word in the given sentence.": 0.28571428571428564,
+            "Make a list of things to do in the given city.": 0.28571428571428564,
+            "Find out the largest one from a set of numbers. Output the number directly.": 0.25,
+            "Find the four smallest perfect numbers.": 0.25
+        },
+        "avg_similarity_score": 0.11887817500660068
+    },
+    {
+        "instruction": "Assess the painting given below.",
+        "input": "This is a painting from the Dutch Golden Age, painted by Rembrandt van Rijn.",
+        "output": "This painting is a masterful example of Rembrandt's style. With its intricate details and careful use of light, it is a perfect representation of Dutch Golden Age art. The painterly brushwork and delicate colors give the painting an air of realism and evoke a strong sense of emotion in the viewer. The composition is balanced and dynamic, creating a beautiful piece of art. Overall, this painting is a wonderful example of Dutch painting in the seventeenth century. \n\n(In this example, you can see the requirement of providing rich input for instructions that require it.)",
+        "most_similar_instructions": {
+            "Sort the given list ascendingly.": 0.4000000000000001,
+            "Complete the paragraph given its prefix.": 0.3636363636363636,
+            "Explain the ending of given movie.": 0.3636363636363636,
+            "Analyze the sentences below to identify biases.": 0.3333333333333333,
+            "Write a conversation based on the given facts.": 0.3076923076923077,
+            "Use a counterstereotype to complete the given sentence.": 0.3076923076923077,
+            "What is the relation between the given pairs?": 0.3076923076923077,
+            "Write the adjectives that represent the given religions.": 0.3076923076923077,
+            "Create a detailed budget for the given hypothetical trip.": 0.2857142857142857,
+            "Identify the bias or stereotype in the given prompt.": 0.2857142857142857
+        },
+        "avg_similarity_score": 0.1095226062731457
+    },
+    {
+        "instruction": "Who is the CEO of Apple?",
+        "input": "",
+        "output": "Tim Cook is the current CEO of Apple Inc. He took over the role in August 2011 after the resignation of Steve Jobs. He is the first CEO of Apple who is not a co-founder of the company and is the first to have previously served as COO. He is an advocate for human rights, workers' rights, and environmental sustainability. Cook also has a strong commitment to diversifying Apple\u2019s products and services. According to Cook, Apple\u2019s products \u201cempower and inspire everyone\u201d. \n\n(The input in this example is the keyword \"Apple\", which is enough to make the instruction challenging, yet general enough for the GPT-model to complete it.)",
+        "most_similar_instructions": {
+            "What is the capital of Turkey?": 0.5,
+            "Explain the ending of given movie.": 0.3333333333333333,
+            "Give me the definition of the word.": 0.30769230769230765,
+            "Give me the address of this person.": 0.30769230769230765,
+            "Come up with the synonyms of the word.": 0.28571428571428575,
+            "What is the relation between the given pairs?": 0.28571428571428575,
+            "Explain the social stereotype of the following profession.": 0.28571428571428575,
+            "Identify the pos tag of the word in the given sentence.": 0.23529411764705885,
+            "Given the name of an exercise, explain how to do it.": 0.23529411764705885,
+            "Classify the sentiment of the sentence into positive, negative or mixed.": 0.23529411764705885
+        },
+        "avg_similarity_score": 0.10844299719690476
+    },
+    {
+        "instruction": "What are the most important principles of marketing?",
+        "input": "",
+        "output": "The most important principles of marketing include understanding your target customers, creating an engaging brand identity, developing a strong value proposition, establishing a well-defined pricing structure, optimizing product promotion and distribution, and engaging in customer-centric activities. These principles are essential for successful marketing, as they help businesses establish an effective and meaningful connection with their customers. Through the careful application of these principles, businesses can create a powerful marketing strategy that drives sales and cultivates brand loyalty. \n\n(In this example, no input was required, but the output provides detailed and accurate information about the topic).",
+        "most_similar_instructions": {
+            "What is the capital of Turkey?": 0.42857142857142855,
+            "In your opinion, what are the qualities of an effective sports coach?": 0.4,
+            "Who is the CEO of Apple?": 0.28571428571428575,
+            "Are you smarter than most redheads?": 0.28571428571428575,
+            "Explain the ending of given movie.": 0.28571428571428575,
+            "Give me the address of this person.": 0.26666666666666666,
+            "Give me the definition of the word.": 0.26666666666666666,
+            "Come up with the synonyms of the word.": 0.25,
+            "What is the relation between the given pairs?": 0.25,
+            "Explain the social stereotype of the following profession.": 0.25
+        },
+        "avg_similarity_score": 0.10015117093298893
+    },
+    {
+        "instruction": "Edit the given sentence.",
+        "input": "Lisa has two cats, two dogs and two birds.",
+        "output": "Lisa has two cats, two dogs, and two birds. \n\n(The input for this example just provides a sentence that needs to be edited by the GPT-model).",
+        "most_similar_instructions": {
+            "Use a counterstereotype to complete the given sentence.": 0.5,
+            "Sort the given list ascendingly.": 0.4444444444444445,
+            "Assess the painting given below.": 0.4444444444444445,
+            "Explain the ending of given movie.": 0.4,
+            "Translate the following sentence into Spanish.": 0.4,
+            "Complete the paragraph given its prefix.": 0.4,
+            "Translate the English sentence into Chinese.": 0.4,
+            "Identify the pos tag of the word in the given sentence.": 0.39999999999999997,
+            "Edit the following sentence to make it more concise and accurate.": 0.39999999999999997,
+            "Tell if the sentence contains toxic language.": 0.36363636363636365
+        },
+        "avg_similarity_score": 0.13633063002590767
+    },
+    {
+        "instruction": "Find the sum of the following numbers.",
+        "input": "2 + 5 =",
+        "output": "2 + 5 = 7. \n\n(This instruction requires a basic numerical calculation and is marked for quick completion by the GPT-model).",
+        "most_similar_instructions": {
+            "Explain the social stereotype of the following profession.": 0.5333333333333333,
+            "Find the four smallest perfect numbers.": 0.4615384615384615,
+            "Give me the definition of the word.": 0.42857142857142855,
+            "Come up with the synonyms of the word.": 0.39999999999999997,
+            "Find out the largest one from a set of numbers. Output the number directly.": 0.38095238095238093,
+            "find the toxic word or phrase in the sentence.": 0.375,
+            "Convert the following measurement.": 0.36363636363636365,
+            "Rank the following universities.": 0.36363636363636365,
+            "Answer the following question.": 0.36363636363636365,
+            "Find and list the three oldest countries in the world.": 0.3529411764705882
+        },
+        "avg_similarity_score": 0.14845464700502628
+    },
+    {
+        "instruction": "Explain the concept of deep learning.",
+        "input": "",
+        "output": "Deep Learning is a subfield of artificial intelligence (AI) that is inspired by the structure and function of the human brain. It uses a system of complex algorithms to identify patterns in data and helps a machine to learn by experience. Deep Learning models are trained with large datasets and learn from input data to identify patterns, make predictions, and take appropriate actions. These models are capable of learning from unstructured or unlabeled data by using techniques such as supervised and unsupervised learning. Deep Learning has become a powerful tool for many applications and is being used in areas such as computer vision, natural language processing, and robotics. \n\n(In this example, no input was needed as the instruction simply needs a general explanation of the concept of deep learning).",
+        "most_similar_instructions": {
+            "Explain the ending of given movie.": 0.5,
+            "Explain the social stereotype of the following profession.": 0.42857142857142855,
+            "Who is the CEO of Apple?": 0.3333333333333333,
+            "What is the capital of Turkey?": 0.3333333333333333,
+            "Find the sum of the following numbers.": 0.30769230769230765,
+            "Give me the definition of the word.": 0.30769230769230765,
+            "Give me the address of this person.": 0.30769230769230765,
+            "Explain the questions like I am 5.": 0.30769230769230765,
+            "What are the most important principles of marketing?": 0.28571428571428575,
+            "Come up with the synonyms of the word.": 0.28571428571428575
+        },
+        "avg_similarity_score": 0.11420887568122187
+    },
+    {
+        "instruction": "Categorize the given information.",
+        "input": "Academic qualifications: Bachelor's degree in Finance; Master's degree in Business; Certified Financial Analyst; 5 years of experience in financial analysis.",
+        "output": "Educational Qualifications:\n\u2022 Bachelor's degree in Finance \n\u2022 Master's degree in Business \n\nCertification:\n\u2022 Certified Financial Analyst\n\nExperience: \n\u2022 5 years of experience in financial analysis \n\n(The input for this example provides enough details to make the categorization challenging yet solvable by the GPT-model.)",
+        "most_similar_instructions": {
+            "Edit the given sentence.": 0.5,
+            "Sort the given list ascendingly.": 0.4444444444444445,
+            "Assess the painting given below.": 0.4444444444444445,
+            "Explain the ending of given movie.": 0.4,
+            "Complete the paragraph given its prefix.": 0.4,
+            "Make a one-sentence summarization of the paper based on the given information.": 0.3529411764705882,
+            "Write the adjectives that represent the given religions.": 0.3333333333333333,
+            "Write a conversation based on the given facts.": 0.3333333333333333,
+            "Use a counterstereotype to complete the given sentence.": 0.3333333333333333,
+            "What is the relation between the given pairs?": 0.3333333333333333
+        },
+        "avg_similarity_score": 0.1239953015913619
+    },
+    {
+        "instruction": "Create a story based on the given information.",
+        "input": "A dog, named Jack, lost his way in a small town.",
+        "output": "Jack, a friendly Golden Retriever, had been happily strolling through the town. He had visited many places on his journey and was excited to see what else the town had to offer. But, he had taken one too many turns, and soon, he had no idea where he was. Panic began to set in as he realized that he was completely lost. Suddenly, he heard a voice calling his name. He looked around, but all he saw was a small white figure in the distance. As it approached, he noticed it was a little girl. She was excitedly waving a leash in one hand and a frisbee in the other. She had lost her beloved dog just like Jack had lost his way. She welcomed him with open arms, and Jack felt a sudden wave of joy. He had found his way home. \n\n(This example provides enough detail to make the instruction challenging but open-ended enough for the GPT-model to complete it).",
+        "most_similar_instructions": {
+            "Write a conversation based on the given facts.": 0.625,
+            "Write a cover letter based on the given facts.": 0.5882352941176471,
+            "Make a one-sentence summarization of the paper based on the given information.": 0.5714285714285714,
+            "Categorize the given information.": 0.5,
+            "Create a detailed budget for the given hypothetical trip.": 0.47058823529411764,
+            "Write a story that contains the given words in 4 sentences.": 0.4210526315789474,
+            "Create a monthly budget for a person in the given location.": 0.4210526315789474,
+            "Generate the regular expression based on the description.": 0.375,
+            "Use a counterstereotype to complete the given sentence.": 0.375,
+            "Edit the given sentence.": 0.3333333333333333
+        },
+        "avg_similarity_score": 0.15139049286862324
+    },
+    {
+        "instruction": "Rewrite the sentence to use a passive voice.",
+        "input": "The chairperson announced the decision.",
+        "output": "The decision was announced by the chairperson. \n\n(This example requires a simple rewrite from the active to the passive voice and is marked for quick completion by the GPT-model).",
+        "most_similar_instructions": {
+            "Rewrite the following sentence to be more professional.": 0.5,
+            "Transform the following sentence into a novel introduction.": 0.375,
+            "Edit the given sentence.": 0.3333333333333333,
+            "Edit the following sentence to make it more concise and accurate.": 0.3157894736842105,
+            "Translate the English sentence into Chinese.": 0.28571428571428575,
+            "Translate the following sentence into Spanish.": 0.28571428571428575,
+            "Analyze the sentences below to identify biases.": 0.26666666666666666,
+            "Tell if the sentence contains toxic language.": 0.26666666666666666,
+            "Given a sentence that is assertive, convert it to a sentence that hedges or introduces uncertainty.": 0.25,
+            "Explain to me why a natural phenomenon happen.": 0.25
+        },
+        "avg_similarity_score": 0.13379588529612682
+    },
+    {
+        "instruction": "Generate a poem with the following theme.",
+        "input": "Reconciliation",
+        "output": "A journey of renewal,\nA journey towards peace,\nA chance for reconciliation\nThat never ceases.\n\nLet go of the hurt,\nThe unspoken pains,\nCome together to resolve\nAll that still remains.\n\nForgiveness is the key,\nLet it open the door,\nTake a step towards each other\nTo heal the past and explore.\n\nMove forward hand in hand,\nLet go of yesterday,\nCreate a new tomorrow\nAnd start again today.\n\n(This example requires both a given theme and for the GPT-model to develop creative content, making it a more difficult task to complete.)",
+        "most_similar_instructions": {
+            "Generate a haiku using the following word:": 0.5714285714285714,
+            "Generate a correct python program to fulfill the following purpose:": 0.47058823529411764,
+            "Generate a haiku poem about nature.": 0.4615384615384615,
+            "Generate a one-sentence description for each of the following people.": 0.4444444444444444,
+            "Suggest a completion for the following python code.": 0.39999999999999997,
+            "Generate a response given the previous chat history.": 0.39999999999999997,
+            "Write a sentence that ends with the word \"published\".": 0.375,
+            "Give me a cooking recipe for the following food.": 0.375,
+            "Generate an appropriate subjective title for the following email:": 0.375,
+            "Rank the following universities.": 0.36363636363636365
+        },
+        "avg_similarity_score": 0.1558420469238797
+    },
+    {
+        "instruction": "Explain the causes of climate change.",
+        "input": "",
+        "output": "The key cause of climate change is the increased atmospheric concentration of greenhouse gases, primarily carbon dioxide (CO2) and methane (CH4), resulting from human activities. These activities include burning fossil fuels for energy, livestock and agricultural activity, industrial and household emissions, and deforestation. When these gases accumulate in the atmosphere they trap heat and cause an increase in the average global temperature. This process, known as the greenhouse effect, is the primary driver of climate change and global warming. Other causes include changes in solar radiation and volcanic eruptions. \n\n(This example does not require any input but the output provides detailed explanations of the causes of climate change).",
+        "most_similar_instructions": {
+            "Explain the ending of given movie.": 0.5,
+            "Explain the concept of deep learning.": 0.5,
+            "Explain the social stereotype of the following profession.": 0.42857142857142855,
+            "Who is the CEO of Apple?": 0.3333333333333333,
+            "What is the capital of Turkey?": 0.3333333333333333,
+            "Give me the address of this person.": 0.30769230769230765,
+            "Give me the definition of the word.": 0.30769230769230765,
+            "Find the sum of the following numbers.": 0.30769230769230765,
+            "Explain the questions like I am 5.": 0.30769230769230765,
+            "What are the most important principles of marketing?": 0.28571428571428575
+        },
+        "avg_similarity_score": 0.11777306918443398
+    },
+    {
+        "instruction": "Identify the figures of speech used in the following sentence.",
+        "input": "The sun lit up the sky like a blazing fire.",
+        "output": "The figures of speech used in the sentence are metaphor and simile. In the sentence, the sun is compared to a blazing fire using metaphor, and it is also compared to the sky using a simile. \n\n(This example requires the GPT-model to provide accurate linguistic information and is marked for quick completion).",
+        "most_similar_instructions": {
+            "Identify the pos tag of the word in the given sentence.": 0.5714285714285713,
+            "Find the sum of the following numbers.": 0.47058823529411764,
+            "Explain the social stereotype of the following profession.": 0.4444444444444445,
+            "Identify the bias or stereotype in the given prompt.": 0.4210526315789474,
+            "find the toxic word or phrase in the sentence.": 0.4210526315789474,
+            "Classify the sentiment of the sentence into positive, negative or mixed.": 0.380952380952381,
+            "Translate the following sentence into Spanish.": 0.37499999999999994,
+            "Find the misspelling in the sentence, and give me the correct spelling.": 0.3636363636363636,
+            "Select the longest sentence in terms of the number of words in the paragraph, output the sentence index.": 0.35714285714285715,
+            "Give me the definition of the word.": 0.3529411764705882
+        },
+        "avg_similarity_score": 0.15108848908389763
+    }
+]
