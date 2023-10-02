@@ -40,7 +40,7 @@ class OpenAIDecodingArguments(object):
 def openai_completion(
     prompts: Union[str, Sequence[str], Sequence[dict[str, str]], dict[str, str]],
     decoding_args: OpenAIDecodingArguments,
-    model_name="text-davinci-005",
+    model_name="gpt-3.5-turbo-instruct",
     sleep_time=2,
     batch_size=1,
     max_instances=sys.maxsize,
