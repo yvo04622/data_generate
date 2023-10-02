@@ -40,7 +40,7 @@ class OpenAIDecodingArguments(object):
 def openai_completion(
     prompts: Union[str, Sequence[str], Sequence[dict[str, str]], dict[str, str]],
     decoding_args: OpenAIDecodingArguments,
-    model_name="gpt-3.5-turbo",
+    model_name="text-davinci-005",
     sleep_time=2,
     batch_size=1,
     max_instances=sys.maxsize,
@@ -52,6 +52,8 @@ def openai_completion(
     Sequence[StrOrOpenAIObject],
     Sequence[Sequence[StrOrOpenAIObject]],
 ]:
+    openai.api_endpoint = "https://api.openai.com/v1/chat/completions"
+
     """Decode with OpenAI API.
 
     Args:
