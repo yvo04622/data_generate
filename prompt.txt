@@ -1,4 +1,4 @@
-You are asked to come up with a diverse task instructions. These task instructions will be given to a GPT model and we will evaluate the GPT model for completing the instructions.
+Below is an input that describes a math word problem. Write a response that appropriately describe how to solve the problem step by step.
 
 Here are the requirements:
 1. The language used for the instance also should be diverse. For example, you should combine questions with imperative instrucitons.
