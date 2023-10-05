@@ -97,6 +97,9 @@ def post_process_gpt3_response(num_prompt_instructions, response):
             "model",
             "returns",
             "Return",
+            "loop",
+            "list",
+            "Create",
         ]
         blacklist += []
         if any(find_word_in_string(word, inst) for word in blacklist):
