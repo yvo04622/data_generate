@@ -1870,5 +1870,329 @@
             "A group of friends shared a pizza equally. If each person ate 2/5 of a slice, and there were 8 slices in total, how many friends were in the group?": 0.21875
         },
         "avg_similarity_score": 0.1282901930685375
+    },
+    {
+        "instruction": "The ratio of boys to girls in the classroom is 3 to 5. There are 48 students in the classroom. How many boys and girls are there?",
+        "input": "",
+        "output": "To solve this problem, we need to first find the total number of parts in the ratio, which is 3 + 5 = 8.\n\nNext, we can use this information to find the number of boys and girls in the classroom:\n\n- The first part of the ratio (3 out of 8) represents the number of boys.\n- The second part of the ratio (5 out of 8) represents the number of girls.\n\nNow, we can use proportional reasoning to find the number of boys and girls:\n\n- Since there are 48 students in total, we can divide 48 by 8 (the total number of parts) to find the size of one part.\n- This gives us a result of 6, which means each part represents 6 students.\n- Therefore, there are 3 parts of boys and 5 parts of girls.\n- Now, we can multiply the number of parts by 6 to find the number of boys and girls:\n\n   Number of boys = 3 * 6 = 18\n\n   Number of girls = 5 * 6 = 30\n\nSo, in the classroom, there are 18 boys and 30 girls.",
+        "most_similar_instructions": {
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.6181818181818182,
+            "The ratio of boys to girls on a sports team is 3:5. If there are 24 boys, how many girls are on the team?": 0.576923076923077,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.4897959183673469,
+            "Given the ratio of red marbles to blue marbles is 3:5, and there are 24 blue marbles in total. Find the total number of marbles.": 0.4150943396226415,
+            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.37288135593220334,
+            "In a survey, it was found that 3 out of every 5 students prefer pizza over hamburger. If there are 150 students in the class, how many prefer pizza?": 0.35714285714285715,
+            "On a shelf, there are a total of 40 books. If the ratio of fiction books to non-fiction books is 3:2, how many non-fiction books are there on the shelf?": 0.3333333333333333,
+            "There are 50 students in a class. The number of boys is 15 more than twice the number of girls in the class. Find the number of boys and girls in the class.": 0.3333333333333333,
+            "A store sells 32 red shirts and 48 blue shirts. If the ratio of red shirts to blue shirts is 4 to 3, how many total shirts are sold?": 0.32142857142857145,
+            "In a survey, it was found that the ratio of male participants to female participants was 3:5. If there were a total of 160 participants, how many of them were male and how many were female?": 0.3125
+        },
+        "avg_similarity_score": 0.15895223677239828
+    },
+    {
+        "instruction": "There are 40 students in a class, and 70% of them prefer pizza over burgers for lunch. If 20 students prefer pizza, how many students prefer burgers for lunch?",
+        "input": "",
+        "output": "To find the number of students who prefer burgers for lunch, we can use the given information along with the concept of proportions. Here's the step-by-step process to solve this problem:\n\n1. Identify the total number of students in the class (40) and the percentage who prefer pizza (70%).\n\n2. Convert the percentage to a decimal by dividing it by 100: 70 / 100 = 0.70.\n\n3. Set up a proportion by writing the fraction of students who prefer pizza (20/40) over the decimal form of the percentage (0.70).\n\n4. Solve the proportion to find the total number of students who prefer burgers:\n\n    20/40 = x / 0.70\n\n    By cross-multiplication, we get: 0.70x = 20*40\n\n    Dividing both sides by 0.70, we get: x = (800 / 0.70) = 1142.85 (approx.)\n\n    Therefore, the total number of students who prefer burgers for lunch is approximately 23.",
+        "most_similar_instructions": {
+            "In a survey, it was found that 3 out of every 5 students prefer pizza over hamburger. If there are 150 students in the class, how many prefer pizza?": 0.3793103448275862,
+            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.34375,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.3142857142857143,
+            "In a class, 40% of students got A, 55% of students got B and the remaining got C. If there are 200 students, how many received each grade?": 0.28070175438596495,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.27450980392156865,
+            "In a school, there are 200 students in the science club, 150 students in the art club, and 80 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.2686567164179104,
+            "In a high school, there are 180 students in the chess club, 120 students in the debate club, and 60 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.2647058823529412,
+            "A group of 50 students is surveyed about their ice cream preferences. It is found that 30 students prefer chocolate, 10 students prefer vanilla, and 5 students prefer both. How many students do not prefer either chocolate or vanilla?": 0.2647058823529412,
+            "A group of friends wants to order pizza for dinner. If each person can eat 2 slices of pizza, and there are 8 people in the group, how many pizzas should they order to have enough for everyone to have 2 slices each?": 0.25,
+            "There is a total of 200 students in class XI. 120 of them study mathematics, 50 students study commerce and 30students study both mathematics and commerce. Find the number of students who study mathematics or commerce.": 0.24615384615384614
+        },
+        "avg_similarity_score": 0.11863468750079374
+    },
+    {
+        "instruction": "A school has $3000 to spend on 120 textbooks. If they have already spent $1000, how much can they spend on each textbook with the remaining budget?",
+        "input": "",
+        "output": "To find the amount that can be spent on each textbook with the remaining budget, you need to use the following steps:\n\nStep 1: Determine the total cost of all 120 textbooks, which is $3000.\n\nStep 2: Find the amount already spent, which is $1000.\n\nStep 3: Calculate the remaining budget by subtracting the amount spent from the total budget:\n\n$3000 - $1000 = $2000\n\nThis is the amount that can be spent on the remaining textbooks.\n\nStep 4: Finally, divide the remaining budget by the number of textbooks to find the cost per textbook:\n\n$2000 / 120 = $16.67\n\nTherefore, the school can spend $16.67 on each textbook with the remaining budget.",
+        "most_similar_instructions": {
+            "The ratio of boys to girls on a sports team is 3:5. If there are 24 boys, how many girls are on the team?": 0.23076923076923075,
+            "A bakery used 3 bags of flour for every 4 bags of sugar when making their famous muffins. If they have 120 bags of flour, how many bags of sugar will they need to make the muffins?": 0.21875,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.21818181818181817,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.208955223880597,
+            "A bakery offers a discount of 10% on all orders above $50. If the total bill for a customer's order is $75, how much did the discount save the customer?": 0.20689655172413793,
+            "A bakery is making cakes for a bake sale. For every 3 chocolate cakes, they make 5 vanilla cakes. If they have 27 chocolate cakes, how many cakes will they have in total after making an equal number of each flavor?": 0.2058823529411765,
+            "A Ferris wheel has a radius of 15 meters, and it takes 2 minutes to complete one full rotation. If someone is on the Ferris wheel, how fast is their vertical height changing when they are 10 meters above the ground?": 0.2058823529411765,
+            "A recipe calls for 2/3 cup of sugar. If a bag contains 2 1/4 cups, how many batches can you make with one full bag?": 0.18518518518518517,
+            "A group of friends went camping and they had to divide $200 equally for food. If they ended up with $25 each, how many friends went camping?": 0.18518518518518517,
+            "A gardener is planting flowers in rows. She has 20 red flowers and 30 white flowers. What is the largest number of flowers she can plant in each row with the same number of red and white flowers?": 0.18461538461538463
+        },
+        "avg_similarity_score": 0.11194314275795121
+    },
+    {
+        "instruction": "The length of a rectangular garden is 25 meters more than its width. If the perimeter of the garden is 200 meters, what are the dimensions of the garden?",
+        "input": "",
+        "output": "To find the dimensions of the rectangular garden, you can follow these steps:\n\n1. **Let the Width be Represented:** Let's represent the width of the garden as x. Since the length is 25 meters more than the width, we can represent it as x + 25.\n\n2. **Write the Formula for Perimeter:** The perimeter of a rectangle is defined as the sum of all its sides. In this case, the perimeter is 200 meters, so you can write the equation as follows: 2(x + x + 25) = 200.\n\n3. **Combine Like Terms:** Simplify the equation by combining like terms. Add the values in the parentheses and set the equation equal to 200: 2(2x + 25) = 200.\n\n4. **Isolate the Variable:** To solve for x, divide both sides of the equation by 2: 2x + 25 = 100.\n\n5. **Simplify Further:** Perform the division on the left side of the equation to get: 2x = 100 - 25.\n\n6. **Solve for x:** Subtract 25 from both sides of the equation: 2x = 75.\n\n7. **Calculate the Length:** Now that you have the value of x, you can calculate the length of the garden, which is x + 25.\n\n8. **Final Step:** Provide the dimensions of the garden as the width and length. However, do not give the final numerical answer.\n\nBy following these steps, you can find the dimensions of the rectangular garden with a given perimeter.",
+        "most_similar_instructions": {
+            "A rectangle's length is 4 times its width. If the area is 60 square units, what are the dimensions of the rectangle?": 0.4999999999999999,
+            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.4230769230769231,
+            "You have a rectangular garden with a length of 8 meters and a width of 5 meters. Calculate the perimeter of the garden.": 0.4230769230769231,
+            "The average weight of a group of 15 people is 160 pounds. If the average weight of 10 people in the group is 190 pounds, what is the average weight of the remaining 5 people?": 0.40625,
+            "The average age of a family of 4 is 35. If the father's age is 48, what is the average of the other family members?": 0.4,
+            "The radius of a circle is 5 meters. Find the circumference of the circle.": 0.37209302325581395,
+            "The perimeter of a rectangle is 28 inches. The length is 2 inches more than the width. Find the length and width of the rectangle.": 0.3703703703703704,
+            "The cost of an item is increased by 25%. If the new cost is $150, what was the original cost?": 0.3673469387755102,
+            "There are 50 students in a class. The number of boys is 15 more than twice the number of girls in the class. Find the number of boys and girls in the class.": 0.3548387096774193,
+            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.3333333333333333
+        },
+        "avg_similarity_score": 0.17483893139935505
+    },
+    {
+        "instruction": "Pete and Tom each have some marbles. Pete has twice as many marbles as Tom + 10. If Tom has 'x' marbles, how many marbles does Pete have in terms of 'x'?",
+        "input": "",
+        "output": "To find out how many marbles Pete has in terms of 'x,' we can use the following steps:\n\n1. **Define Variables:** Let's define 'x' as the number of marbles Tom has and 'y' as the number of marbles Pete has.\n\n2. **Given Information:** It is given that Pete has twice as many marbles as Tom + 10. This means that y = 2(x+10).\n\n3. **Solve for Pete's Marbles:** To find the number of Pete's marbles in terms of 'x,' we need to rearrange the equation from step 2 to isolate 'y':\n\n   Distribute the 2 to the terms inside the parenthesis: y = 2x +",
+        "most_similar_instructions": {
+            "Sally has twice as many apples as Bob. If Sally has 'a' apples, how many apples does Bob have in terms of 'a'?": 0.5185185185185185,
+            "A sandwich shop has an equal number of turkey sandwiches and chicken sandwiches. If there are 32 turkey sandwiches and 40 chicken sandwiches, how many sandwiches does the shop have in total?": 0.2222222222222222,
+            "A train travels at a speed of 'v' km/h. If it travels for 't' hours, how far does it travel in terms of 'v' and 't'?": 0.20689655172413793,
+            "A classroom has 30 students. 12 students have blue pencils, 17 students have red pencils, and 25 students have yellow pencils. How many students have all three colors of pencils?": 0.19672131147540983,
+            "Leon has 5 red apple are 3 green apples then 2 apples were taken away. How many apples does Leon have now?": 0.18867924528301885,
+            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.18750000000000003,
+            "John has 30 marbles, 18 of which are red and 12 of which are blue. Jane has 20 marbles, all of them either red or blue. If the ratio of the red marbles to the blue marbles is the same for both John and Jane, then John has how many more blue marbles than Jane?": 0.18604651162790697,
+            "John is 12 years older than his sister. If John is twice as old as his sister, how old is each of them?": 0.18518518518518517,
+            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.1818181818181818,
+            "Mary has 36 marbles, and she wants to arrange them in bags so that each bag has the same number of marbles. What is the greatest number of marbles that can be in each bag?": 0.1818181818181818
+        },
+        "avg_similarity_score": 0.08970483903737737
+    },
+    {
+        "instruction": "A student is trying to earn a 90% average in a class. She currently has an 80% average after completing 4 tests. What score does she need to get on her fifth and final test to achieve a 90% average in the class?",
+        "input": "",
+        "output": "To solve this problem, we can use the concept of weighted averages.\n\nStep 1: Find the total weight of the 5 tests.\n\nSince the student has already taken 4 tests, we know that the total weight of these tests is 4. The fifth and final test will then have a weight of 1.\n\nTotal weight = 4 + 1 = 5 tests.\n\nStep 2: Find the total points earned by the student so far.\n\nSince the student's current average is 80%, we can assume that she has earned 80 points out of 100 for each of the 4 tests she has taken.\n\nTotal points earned = (80% of 100) * 4 tests = 80 points/test * 4 tests = 320 points.\n\nStep 3: Find the total points needed to achieve a 90% average.\n\nTo have a 90% average in the class, the student needs to have a total of 90% of 100 (= 90 points) for each of the 5 tests.\n\nTotal points needed = (90% of 100) * 5 tests = 90 points/test * 5 tests = 450 points.\n\nStep 4: Calculate the score the student needs to get on the fifth test.\n\nTo find the score needed on the fifth test, subtract the total points earned from the total points needed and divide it by the weight of the fifth test.\n\nRequired score on the fifth test = (Total points needed - Total points earned) / Weight of the fifth test = (450 - 320) / 1 = 130 points.\n\nTherefore, the student needs to score 130 points on the fifth test in order to achieve a 90% average in the class.",
+        "most_similar_instructions": {
+            "In a class of 30 students, the average score of boys is 85% and the average score of girls is 90%. If there are 15 boys in the class, what is the average score of the remaining girls?": 0.24691358024691357,
+            "Sarah is a math teacher who has been tracking the grades of her 25 students. On their last test, the average score was 80%. If Sarah's goal is to raise the class average to at least 85%, what is the minimum average score her students need to achieve on their next test?": 0.22916666666666669,
+            "A gardener is planting flowers in rows. She has 20 red flowers and 30 white flowers. What is the largest number of flowers she can plant in each row with the same number of red and white flowers?": 0.2222222222222222,
+            "It takes Emma 2 and a half hours to read a 350-page book. If she reads at a constant rate, how many minutes does she need to read 100 pages?": 0.2162162162162162,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.2153846153846154,
+            "There are 50 students in a class. The number of boys is 15 more than twice the number of girls in the class. Find the number of boys and girls in the class.": 0.2105263157894737,
+            "A ball is rolled at a velocity of 12 m/sec. After 36 seconds, it comes to a stop. What is the acceleration of the ball?": 0.2028985507246377,
+            "A group of 50 students took a math test. If 25 female students scored an average of 85 and the male students scored an average of 78, what was the overall average score for the group?": 0.20253164556962022,
+            "How far is a house in New York if it takes you 5 hours to get there and your average speed is 35 miles per half hour?": 0.2,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.1971830985915493
+        },
+        "avg_similarity_score": 0.11639361434729711
+    },
+    {
+        "instruction": "A farmer has 400 feet of fencing and wants to enclose a rectangular area of his farmland. What is the maximum area he can enclose?",
+        "input": "",
+        "output": "To solve this problem, we need to use the formula for the area of a rectangle:\n\nArea = length * width\n\nStep 1: Let's denote the length as \"l\" and the width as \"w.\"\n\nStep 2: We know that the farmer has a total of 400 feet of fencing. This means the perimeter of the rectangle (which is equal to the total length of fencing used) can be calculated as:\n\nperimeter = 2l + 2w = 400\n\nStep 3: We can also express the perimeter in terms of one variable. Since we are looking for the maximum area, we can assume that the length and width of the rectangle are equal (because the area would be maximum when it's a square):\n\nperimeter = 2l + 2l = 4l = 400\n\nStep 4: Solve for l:\n\nl = 400 / 4 = 100 feet\n\nStep 5: Now, we can use this value for l to find the width:\n\nw = 100 feet\n\nStep 6: Finally, we can calculate the maximum area:\n\nArea = length * width = 100 feet * 100 feet = 10,000 square feet.\n\nTherefore, the farmer can enclose a maximum area of 10,000 square feet with 400 feet of fencing.",
+        "most_similar_instructions": {
+            "A triangle has a height of 12 inches and a base of 16 inches. Calculate the area of the triangle.": 0.35555555555555557,
+            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.3111111111111111,
+            "A group of 10 friends spends a total of $350 on lunch. What is the average cost of lunch per person?": 0.30434782608695654,
+            "A hotel has a total of 50 rooms, with 20 of them occupied. What is the occupancy rate of the hotel?": 0.30434782608695654,
+            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.30434782608695654,
+            "Mary has 36 marbles, and she wants to arrange them in bags so that each bag has the same number of marbles. What is the greatest number of marbles that can be in each bag?": 0.3,
+            "A circular pond has a radius of 6 meters. Calculate the area of the pond.": 0.3,
+            "David has 15 blue marbles and 21 red marbles. If he wants to make sure that all his marbles are divided equally among his 3 friends, what is the greatest number of blue and red marbles he can give to each friend?": 0.2985074626865672,
+            "A car starts from velocity of 0 m/sec to travel with a velocity of 10 m/sec east in 20 seconds. What is the acceleration of the car?": 0.29629629629629634,
+            "A farmer wants to plant apple trees and orange trees in rows. If he wants each row to have the same number of apple and orange trees and he has 36 apple trees and 48 orange trees, what is the greatest number of trees he can plant in one row?": 0.29333333333333333
+        },
+        "avg_similarity_score": 0.16070118355087015
+    },
+    {
+        "instruction": "A farmer has 35 chickens and rabbits in total. The total number of legs is 94. How many chickens and how many rabbits does the farmer have?",
+        "input": "",
+        "output": "To determine the number of chickens and rabbits the farmer has, we can use the system of equations approach. However, before doing so, we need to take note of the following information:\n\n- The total number of animals is 35 (C + R = 35)\n- The total number of legs is 94 (2C + 4R = 94)\n\nTo solve this system, we can use various methods such as substitution or elimination. Here are the steps to solve this problem:\n\n1. **Solve for One Variable:** Rearrange the first equation to solve for one of the variables (C = 35 - R).\n\n2. **Substitute into the Second Equation:** Substitute the rearranged value into the second equation (2(35 - R) + 4R = 94).\n\n3. **Solve for the Other Variable:** Simplify and solve for the remaining variable (R = 16).\n\n4. **Find the Value of the First Variable:** Once you have the value of one variable, you can find the value of the other variable by substituting the value of R into the first equation (C = 35 - 16).\n\n5. **Final Step:** Provide the final values for both variables (chickens and rabbits), but do not give the final numerical answer.\n\nBy using this approach, we can find the number of chickens and rabbits the farmer has.",
+        "most_similar_instructions": {
+            "A sandwich shop has an equal number of turkey sandwiches and chicken sandwiches. If there are 32 turkey sandwiches and 40 chicken sandwiches, how many sandwiches does the shop have in total?": 0.3389830508474576,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.2857142857142857,
+            "In a survey, it was found that the ratio of male participants to female participants was 3:5. If there were a total of 160 participants, how many of them were male and how many were female?": 0.28125,
+            "A farmer has 400 feet of fencing and wants to enclose a rectangular area of his farmland. What is the maximum area he can enclose?": 0.2692307692307692,
+            "On a shelf, there are a total of 40 books. If the ratio of fiction books to non-fiction books is 3:2, how many non-fiction books are there on the shelf?": 0.26666666666666666,
+            "A person has 2 parents, 4 grandparents, 8 great-grandparents, and so on. Find the number of his ancestors during the 10 generations preceding his own.": 0.2641509433962264,
+            "Given the ratio of red marbles to blue marbles is 3:5, and there are 24 blue marbles in total. Find the total number of marbles.": 0.2641509433962264,
+            "Biologist tagged 900 rabbits in Bryer Lake National Park. At a later date, they found 6 tagged rabbits in a sample of 2000. Estimate the total number of rabbits in Bryer Lake National Park.": 0.2622950819672131,
+            "Mary has 36 marbles, and she wants to arrange them in bags so that each bag has the same number of marbles. What is the greatest number of marbles that can be in each bag?": 0.25806451612903225,
+            "A triangle has a height of 12 inches and a base of 16 inches. Calculate the area of the triangle.": 0.25531914893617025
+        },
+        "avg_similarity_score": 0.16886364732017956
+    },
+    {
+        "instruction": "A store sells T-shirts for $15 each and hats for $10 each. If Tom buys 2 T-shirts and 3 hats, and he has a $55 budget, how much money does he have left over?",
+        "input": "",
+        "output": "To solve this problem, we can use the concept of finding the total cost of items and calculating the change from a given budget. Follow these steps:\n\nStep 1: Identify the information\nTom is buying 2 T-shirts for $15 each and 3 hats for $10 each. He has a $55 budget.\n\nStep 2: Find the Total Cost\nThe total cost of 2 T-shirts and 3 hats can be calculated as:\nTotal cost = (2 x $15) + (3 x $10)\n= $30 + $30\n= $60\n\nStep 3: Calculate the Change\nSince Tom has a $55 budget, we need to determine the change he will receive after making the purchase. This can be calculated as:\nChange = Budget - Total cost\n= $55 - $60\n= -$5\n\nStep 4: Interpret the Results\nA negative value for change means that Tom does not have enough money to buy the items and is short by $5. Therefore, the answer to the problem would be:\nTom has -$5 left over.",
+        "most_similar_instructions": {
+            "A pizza restaurant sells personal pizzas at $8 each and family size pizzas at $15 each. If a group of 6 people orders 3 personal pizzas and 2 family size pizzas, how much does the group owe in total?": 0.29333333333333333,
+            "A store sells 32 red shirts and 48 blue shirts. If the ratio of red shirts to blue shirts is 4 to 3, how many total shirts are sold?": 0.27692307692307694,
+            "Your local bakery sells cupcakes for $2 each and cakes for $20 each. If you have $100 to spend, how many cupcakes and cakes can you buy?": 0.25396825396825395,
+            "A bakery sells chocolate chip cookies for $2 each and peanut butter cookies for $3 each. If the bakery sells 25% more chocolate chip cookies than peanut butter cookies and the total revenue for the day was $120, how many chocolate chip cookies were sold?": 0.24691358024691357,
+            "Pete and Tom each have some marbles. Pete has twice as many marbles as Tom + 10. If Tom has 'x' marbles, how many marbles does Pete have in terms of 'x'?": 0.2388059701492537,
+            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.2318840579710145,
+            "A pizza costs $12 for a medium size with 3 toppings. How much does 6 pizzas cost, including toppings?": 0.2181818181818182,
+            "A sandwich shop has an equal number of turkey sandwiches and chicken sandwiches. If there are 32 turkey sandwiches and 40 chicken sandwiches, how many sandwiches does the shop have in total?": 0.2058823529411765,
+            "During an annual sale, a store reduces the prices of all its products by 20%. If a customer buys products worth $3000 before the sale, how much money will he save on it if he buys products worth $5200 during the sale?": 0.20512820512820512,
+            "Sally has twice as many apples as Bob. If Sally has 'a' apples, how many apples does Bob have in terms of 'a'?": 0.20338983050847456
+        },
+        "avg_similarity_score": 0.10110437562534239
+    },
+    {
+        "instruction": "A pizza restaurant sells slices of pizza for $3 each and whole pizzas for $18 each. If John buys only slices of pizza with $54, how many whole pizzas can he buy with the change?",
+        "input": "",
+        "output": "Let the number of whole pizzas John can buy with the change be x. Here's how to determine the value of x:\n\nStep 1: Identify the number of slices John bought with the change. Since each slice costs $3, the number of slices can be calculated by dividing $54 by $3. Therefore, John bought 18 slices of pizza.\n\nStep 2: Convert the slices to whole pizzas. Since each pizza has 6 slices (3 slices per half pizza), divide the number of slices (18) by 6 to get 3 whole pizzas.\n\nTherefore, John can buy 3 whole pizzas with the change.",
+        "most_similar_instructions": {
+            "Your local bakery sells cupcakes for $2 each and cakes for $20 each. If you have $100 to spend, how many cupcakes and cakes can you buy?": 0.3548387096774193,
+            "A pizza restaurant sells personal pizzas at $8 each and family size pizzas at $15 each. If a group of 6 people orders 3 personal pizzas and 2 family size pizzas, how much does the group owe in total?": 0.3243243243243243,
+            "A store sells T-shirts for $15 each and hats for $10 each. If Tom buys 2 T-shirts and 3 hats, and he has a $55 budget, how much money does he have left over?": 0.3098591549295775,
+            "A group of friends wants to order pizza for dinner. If each person can eat 2 slices of pizza, and there are 8 people in the group, how many pizzas should they order to have enough for everyone to have 2 slices each?": 0.28205128205128205,
+            "A group of friends shared a pizza equally. If each person ate 2/5 of a slice, and there were 8 slices in total, how many friends were in the group?": 0.27272727272727276,
+            "A group of friends went camping and they had to divide $200 equally for food. If they ended up with $25 each, how many friends went camping?": 0.25806451612903225,
+            "A recipe calls for 2/3 cup of sugar. If a bag contains 2 1/4 cups, how many batches can you make with one full bag?": 0.25806451612903225,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.25396825396825395,
+            "A bakery sells chocolate chip cookies for $2 each and peanut butter cookies for $3 each. If the bakery sells 25% more chocolate chip cookies than peanut butter cookies and the total revenue for the day was $120, how many chocolate chip cookies were sold?": 0.25,
+            "There are 40 students in a class, and 70% of them prefer pizza over burgers for lunch. If 20 students prefer pizza, how many students prefer burgers for lunch?": 0.25
+        },
+        "avg_similarity_score": 0.13841085361387195
+    },
+    {
+        "instruction": "In a bag of assorted chocolates, there are 5 dark chocolates, 10 milk chocolates, and 2 white chocolates. What is the probability of picking a dark chocolate at random from the bag?",
+        "input": "",
+        "output": "To find the probability of picking a dark chocolate at random from a bag of assorted chocolates, you can follow these steps:\n\nStep 1: Determine the total number of chocolates in the bag. In this case, there are 5 dark chocolates, 10 milk chocolates, and 2 white chocolates, for a total of 17 chocolates in the bag.\n\nStep 2: Determine the number of dark chocolates in the bag. In this case, there are 5 dark chocolates.\n\nStep 3: Calculate the probability using the formula: Probability = Number of desired outcomes / Total number of outcomes.\nProbability = 5 / 17 = 0.294 or 29.4%\n\nTherefore, the probability of picking a dark chocolate at random from this bag of assorted chocolates is approximately 29.4%.",
+        "most_similar_instructions": {
+            "A bag contains 30 pieces of candy. There are 15 grape, 7 cherry, 3 lemon, 5 strawberry. What is the probability of drawing a lemon?": 0.42105263157894735,
+            "A basket of fruits contains 12 apples and 8 oranges. What is the probability of picking an apple from the basket?": 0.4150943396226415,
+            "In a school with 250 students, 100 are boys and the rest are girls. What is the ratio of boys to girls in the school?": 0.3157894736842105,
+            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.3076923076923077,
+            "In a class in which all students practice at least one sport, 60% of students play soccer or basketball and 10% practice both sports. If there is also 60% that do not play soccer, calculate the probability that a student chosen at random from the class only play soccer.": 0.2962962962962962,
+            "In a class of 30 students, the average score of boys is 85% and the average score of girls is 90%. If there are 15 boys in the class, what is the average score of the remaining girls?": 0.2857142857142857,
+            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.28125,
+            "In a deck of 52 playing cards, you draw one card. What is the probability that you draw a face card (jack, queen, or king)?": 0.2807017543859649,
+            "A fair six-sided die is rolled 10 times. What is the probability of getting exactly two 6s?": 0.28,
+            "The average age of three friends is 25 years old. If two friends are aged 23 and 27,\nwhat is the age of the third friend?": 0.27586206896551724
+        },
+        "avg_similarity_score": 0.16633806952930957
+    },
+    {
+        "instruction": "A school has a total of 500 students. If the number of male students is 150 more than the number of female students, what is the ratio of male students to female students?",
+        "input": "",
+        "output": "To find the ratio of male students to female students in a school with a total of 500 students, you can follow these steps:\n\nDetermine the Number of Female Students: Since the number of male students is 150 more than the number of female students, we can set up an equation: M = F + 150, where M represents the number of male students and F represents the number of female students. We can also determine the total number of students in the school: M + F = 500, where M + F represents the total number of students and 500 represents the total number of students given. \n\nRewrite the Equation: We can rewrite the first equation as F = M - 150 by subtracting 150 from both sides of the equation.\n\nSubstitute Values: Plug in the rewritten equation (F = M - 150) into the second equation (M + F = 500).\n\nPerform the Calculation: Solve the equation for M by combining like terms and then solving for M. Once you have the value of M, you can use this to find the value of F.\n\nRatio Calculation: Once you have the values for both M and F, you can calculate the ratio of male students to female students by dividing the number of male students by the number of female students: M/F = # of Male Students / # of Female Students. \n\nBy following these steps, you'll be able to determine the ratio of male students to female students without providing the final answer output.",
+        "most_similar_instructions": {
+            "A hotel has a total of 50 rooms, with 20 of them occupied. What is the occupancy rate of the hotel?": 0.37037037037037035,
+            "There are 50 students in a class. The number of boys is 15 more than twice the number of girls in the class. Find the number of boys and girls in the class.": 0.36363636363636365,
+            "In a school with 250 students, 100 are boys and the rest are girls. What is the ratio of boys to girls in the school?": 0.3448275862068965,
+            "In a class of 30 students, the average score of boys is 85% and the average score of girls is 90%. If there are 15 boys in the class, what is the average score of the remaining girls?": 0.3380281690140845,
+            "The sum of two numbers is 36. If twice one number is 17 more than the other number, find the numbers.": 0.33333333333333326,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.32432432432432434,
+            "The length of a rectangular garden is 25 meters more than its width. If the perimeter of the garden is 200 meters, what are the dimensions of the garden?": 0.32258064516129037,
+            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.3103448275862069,
+            "The average age of a family of 4 is 35. If the father's age is 48, what is the average of the other family members?": 0.3050847457627119,
+            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.30188679245283023
+        },
+        "avg_similarity_score": 0.17922489409571454
+    },
+    {
+        "instruction": "You want to make a fruit salad with apples, bananas, and oranges in a 2:3:5 ratio respectively. If the total number of fruits you have is 60, how many apples do you need?",
+        "input": "",
+        "output": "To find the number of apples needed to make a fruit salad with a ratio of 2:3:5 for apples, bananas, and oranges respectively, follow these steps:\n\n1. **Understand the Problem:** You are given a ratio of 2:3:5 for apples, bananas, and oranges and a total number of fruits of 60. You want to determine how many apples are needed.\n\n2. **Convert the Ratio into Total Parts:** Add up the individual parts of the ratio to get the total number of parts. In this case, the total number of parts is 10 (2 + 3 + 5).\n\n3. **Find the Number of Apples in the Ratio:** Since the ratio is 2:3:5, you can determine the number of apples by finding 2/10 of the total number of fruits.\n\n4. **Multiply the Total Fruits by 2/10:** To find the number of apples, multiply the total number of fruits by 2/10 (or 0.2):\nNumber of apples = 60 * 0.2\n\n5. **Calculate:** Using this formula, you can find the number of apples needed to make the fruit salad. However, do not provide the final numerical answer as per your request.",
+        "most_similar_instructions": {
+            "A farmer has 35 chickens and rabbits in total. The total number of legs is 94. How many chickens and how many rabbits does the farmer have?": 0.3225806451612903,
+            "A recipe calls for 2 cups of flour. You only have one measuring cup. How many times do you need to use this cup to measure the flour?": 0.3174603174603175,
+            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.2941176470588235,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.2857142857142857,
+            "You have a rectangular garden with a length of 8 meters and a width of 5 meters. Calculate the perimeter of the garden.": 0.27586206896551724,
+            "A cookie recipe calls for 2/3 cups of sugar and 1/2 cups of butter. If you want to make 24 cookies, how much sugar and butter do you need in total?": 0.2647058823529411,
+            "A recipe requires 3 cups of flour and 2 tablespoons of sugar per batch. If you have 9 cups of flour and 6 tablespoons of sugar, how many batches of the recipe can you make?": 0.2571428571428571,
+            "In a survey, it was found that 3 out of every 5 students prefer pizza over hamburger. If there are 150 students in the class, how many prefer pizza?": 0.25,
+            "In a survey, it was found that the ratio of male participants to female participants was 3:5. If there were a total of 160 participants, how many of them were male and how many were female?": 0.25,
+            "A store sells 32 red shirts and 48 blue shirts. If the ratio of red shirts to blue shirts is 4 to 3, how many total shirts are sold?": 0.25
+        },
+        "avg_similarity_score": 0.15613102944258392
+    },
+    {
+        "instruction": "A baker has 5 different flavors of cupcakes and sells 100 cupcakes each day. If 20% of the cupcakes sold are of the most popular flavor, how many cupcakes of that flavor does the baker sell per day?",
+        "input": "",
+        "output": "To find how many cupcakes of the most popular flavor the baker sells per day, you can follow these steps:\n\nStep 1: Identify the total number of cupcakes sold per day, which is 100.\n\nStep 2: Calculate 20% of 100, as that is the percentage of the most popular flavor sold. 20% of 100 cupcakes is (0.20*100) = 20 cupcakes.\n\nStep 3: Therefore, the baker sells 20 cupcakes of the most popular flavor per day.\n\nBy following these steps, you can determine how many cupcakes of the most popular flavor the baker sells per day.",
+        "most_similar_instructions": {
+            "A grocery store sells 240 bags of chips per day. How many bags of chips does the store sell per hour?": 0.3389830508474576,
+            "A sandwich shop has an equal number of turkey sandwiches and chicken sandwiches. If there are 32 turkey sandwiches and 40 chicken sandwiches, how many sandwiches does the shop have in total?": 0.2857142857142857,
+            "A farmer has 35 chickens and rabbits in total. The total number of legs is 94. How many chickens and how many rabbits does the farmer have?": 0.2769230769230769,
+            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.27586206896551724,
+            "A triangle has a height of 12 inches and a base of 16 inches. Calculate the area of the triangle.": 0.27586206896551724,
+            "A recipe requires 3 cups of flour and 2 tablespoons of sugar per batch. If you have 9 cups of flour and 6 tablespoons of sugar, how many batches of the recipe can you make?": 0.273972602739726,
+            "A hotel has a total of 50 rooms, with 20 of them occupied. What is the occupancy rate of the hotel?": 0.2711864406779661,
+            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.2711864406779661,
+            "A school has a total of 500 students. If the number of male students is 150 more than the number of female students, what is the ratio of male students to female students?": 0.2535211267605634,
+            "A pizza restaurant sells slices of pizza for $3 each and whole pizzas for $18 each. If John buys only slices of pizza with $54, how many whole pizzas can he buy with the change?": 0.2465753424657534
+        },
+        "avg_similarity_score": 0.16435666688093203
+    },
+    {
+        "instruction": "A bag contains 5 red marbles, 7 blue marbles, and 3 green marbles. If Person A picks 3 marbles randomly with replacement, and Person B picks 4 marbles randomly without replacement, what is the probability for the total number of red marbles picked by both Person A and Person B to be greater than 3?",
+        "input": "",
+        "output": "To find the probability of the total number of red marbles picked by Person A and Person B to be greater than 3, you can follow these steps:\n\n1. **Identify the Total Number of Marbles:** The bag contains a total of 15 marbles (5 red + 7 blue + 3 green).\n\n2. **Calculate the Probability of Person A Picking Red Marbles:** Since Person A picks 3 marbles randomly with replacement, the probability of getting a red marble on each pick is 5/15, since there are 5 red marbles in the bag. To find the probability for 3 picks, you need to multiply these probabilities together (5/15 * 5/15 * 5/15).\n\n3. **Calculate the Probability of Person B Picking Red Marbles:** Since Person B picks 4 marbles randomly without replacement, the probability of getting a red marble on the first pick is 5/15, since there are 5 red marbles in the bag. For the second pick, there are now 14 marbles left in the bag, so the probability is 5/14. Similarly, for the third and fourth picks, the probabilities are 5/13 and 5/12, respectively. To find the probability for all 4 picks, you need to multiply these probabilities together (5/15 * 5/14 * 5/13 * 5/12).\n\n4. **Find the Total Probability:** Lastly, add the probabilities calculated in steps 2 and 3 to find the total overall probability of the total number of red marbles picked by Person A and Person B to be greater than 3.\n\nBy following these steps, you can find the probability of the event without giving the numerical answer.",
+        "most_similar_instructions": {
+            "A bag of apples contains 12 red apples and 18 green apples. If George randomly picks 3 apples from the bag without replacement, what is the probability that all 3 apples are green?": 0.3636363636363636,
+            "A bag contains 8 red marbles and 12 blue marbles. If two marbles are drawn at random, what is the probability that one marble is red and the other is blue?": 0.3488372093023256,
+            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.3409090909090909,
+            "You have a bag with 12 marbles, 4 of which are green, 3 are red, 2 are blue, and 3 are yellow. If you draw two marbles from the bag without replacement, what is the probability that the first marble is red and the second marble is yellow?": 0.33009708737864074,
+            "A bag contains 8 red balls and 4 green balls. If you draw three balls from the bag one at a time without replacement, what is the probability that all three balls are green?": 0.3146067415730337,
+            "A box contains 10 red balls and 5 blue balls. If you randomly draw two balls from the box without replacement, what is the probability that both balls are red?": 0.3058823529411765,
+            "A bag contains 8 red marbles and 4 blue marbles. If two marbles are selected at random, find the probability that both are red.": 0.3037974683544304,
+            "Given the ratio of red marbles to blue marbles is 3:5, and there are 24 blue marbles in total. Find the total number of marbles.": 0.29629629629629634,
+            "David has 15 blue marbles and 21 red marbles. If he wants to make sure that all his marbles are divided equally among his 3 friends, what is the greatest number of blue and red marbles he can give to each friend?": 0.28865979381443296,
+            "A bag contains 30 pieces of candy. There are 15 grape, 7 cherry, 3 lemon, 5 strawberry. What is the probability of drawing a lemon?": 0.275
+        },
+        "avg_similarity_score": 0.13290343133571458
+    },
+    {
+        "instruction": "A teacher is planning a field trip for her class. The class is divided into two groups, with 8 students in group A and 14 students in group B. The teacher wants to make sure the cost is evenly split between the two groups. If the total cost of the field trip is $560, what is the cost per student in group A?",
+        "input": "",
+        "output": "To find the cost per student in group A, you can follow these steps:\n\n1. Calculate the total number of students in the class:\nTotal number of students = 8 + 14 = 22\n\n2. Find the ratio of students in group A to students in group B:\nRatio of students in group A: students in group B = 8:14\n\n3. Simplify the ratio by dividing both numbers by the greatest common factor, which is 2:\nRatio of students in group A: students in group B = 4:7\n\n4. Use this ratio to find the cost split between the two groups:\n- Total cost = $560\n- Cost for group A = (4/11) * $560 = $160\n\n5. Calculate the cost per student in group A:\n- Number of students in group A = 8\n- Cost per student in group A = $160 / 8 = ? \n\nSo, the cost per student in group A is $ ?.",
+        "most_similar_instructions": {
+            "The average weight of a group of 15 people is 160 pounds. If the average weight of 10 people in the group is 190 pounds, what is the average weight of the remaining 5 people?": 0.24489795918367344,
+            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.2434782608695652,
+            "The cost of an item is increased by 25%. If the new cost is $150, what was the original cost?": 0.24096385542168675,
+            "A 13 feet ladder is placed 5 feet away from a wall. The distance from the ground straight up to the top of the wall is 13 feet. Will the ladder reach the top of the wall?": 0.24,
+            "Jason is playing a game on a rectangular field with corner points A(2, 4), B(2, 10), C(8, 10), and D(8, 4). He needs to calculate the distance between points A and B. What is the length of side AB of the field?": 0.2385321100917431,
+            "A group of 10 friends spends a total of $350 on lunch. What is the average cost of lunch per person?": 0.23809523809523808,
+            "In a class of 30 students, the average score of boys is 85% and the average score of girls is 90%. If there are 15 boys in the class, what is the average score of the remaining girls?": 0.2376237623762376,
+            "A science class has 13 male students and 17 female students. On a field trip, students are divided into groups with equal numbers of males and females. How many groups can be formed if there must be at least 1 male and 1 female in each group?": 0.23636363636363636,
+            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.23157894736842102,
+            "A ladder is placed against a wall such that the angle between the ladder and the ground is 60 degrees. If the ladder is 10 meters long, how high does it reach on the wall?": 0.22448979591836732
+        },
+        "avg_similarity_score": 0.1387643463382564
+    },
+    {
+        "instruction": "Sydney has a bag with 40 marbles, consisting of 4 different colors. The number of red marbles is 5 less than the number of blue marbles. The ratio of yellow marbles to green marbles is 2:3. How many red marbles are in Sydney's bag?",
+        "input": "",
+        "output": "To solve this problem, we need to use the information provided to set up equations and solve for the number of red marbles.\n\n1. Let's represent the number of blue marbles with \"b\" and the number of red marbles with \"r.\"\n\n2. The first equation we can set up is: r = b - 5. This is because the number of red marbles is 5 less than the number of blue marbles.\n\n3. The second equation we can set up is: (y/g) = (2/3). This represents the ratio of yellow to green marbles.\n\n4. Now, to solve for \"b,\" we can use substitution. Since we know that r = b - 5, we can substitute this into the second equation to get a single variable: (y/(b-5)/3) = (2/3).\n\n5. Next, we can cross-multiply to solve for \"y,\" which represents the number of yellow marbles.\n\n6. Once we have the value of \"y,\" we can use the equation we set up earlier (r = b - 5) to solve for \"r,\" which represents the number of red marbles.",
+        "most_similar_instructions": {
+            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.38461538461538464,
+            "A school has a total of 500 students. If the number of male students is 150 more than the number of female students, what is the ratio of male students to female students?": 0.379746835443038,
+            "John has 30 marbles, 18 of which are red and 12 of which are blue. Jane has 20 marbles, all of them either red or blue. If the ratio of the red marbles to the blue marbles is the same for both John and Jane, then John has how many more blue marbles than Jane?": 0.33663366336633666,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.3235294117647059,
+            "Mary has 36 marbles, and she wants to arrange them in bags so that each bag has the same number of marbles. What is the greatest number of marbles that can be in each bag?": 0.32098765432098764,
+            "A store sells 32 red shirts and 48 blue shirts. If the ratio of red shirts to blue shirts is 4 to 3, how many total shirts are sold?": 0.32,
+            "Given the ratio of red marbles to blue marbles is 3:5, and there are 24 blue marbles in total. Find the total number of marbles.": 0.3055555555555556,
+            "There are 50 students in a class. The number of boys is 15 more than twice the number of girls in the class. Find the number of boys and girls in the class.": 0.3037974683544304,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.2972972972972973,
+            "On a shelf, there are a total of 40 books. If the ratio of fiction books to non-fiction books is 3:2, how many non-fiction books are there on the shelf?": 0.27848101265822783
+        },
+        "avg_similarity_score": 0.15864099422336989
+    },
+    {
+        "instruction": "A painter needs to mix blue and yellow paint to make green. The ratio of blue paint to yellow paint is 5:3. If the painter needs 18 cups of green paint, how many cups of blue paint does she need?",
+        "input": "",
+        "output": "To determine the amount of blue paint the painter needs to make 18 cups of green paint, you'll need to follow these steps:\n\nStep 1: Identify the ratio of blue paint to yellow paint, which is 5:3.\n\nStep 2: Determine the total number of parts in the ratio. Since the total ratio is 5:3, there are 8 total parts (5 + 3).\n\nStep 3: Calculate the portion of the mixture that represents blue paint. Since the ratio of blue paint is 5, the portion of blue paint in the mixture is 5/8.\n\nStep 4: Determine the total amount of green paint needed, which is 18 cups.\n\nStep 5: Find the total amount of paint (blue + yellow) needed to make 18 cups of green paint by dividing the amount of green paint (18 cups) by the portion representing blue paint (5/8).\n\nStep 6: Multiply the total amount of paint (from Step 5) by the portion representing blue paint (5/8) to determine the amount of blue paint needed to make 18 cups of green paint.\n\nBy following these steps, you can find out how many cups of blue paint the painter needs without giving the final answer.",
+        "most_similar_instructions": {
+            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.3835616438356165,
+            "In a school, the ratio of boys to girls is 3 to 5. If there are a total of 400 students, how many girls are in the school?": 0.31884057971014496,
+            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.2972972972972973,
+            "In a class of 32 students, the ratio of boys to girls is 5:7. How many girls are in the class?": 0.28571428571428575,
+            "A store sells 32 red shirts and 48 blue shirts. If the ratio of red shirts to blue shirts is 4 to 3, how many total shirts are sold?": 0.2857142857142857,
+            "In a survey, it was found that the ratio of male participants to female participants was 3:5. If there were a total of 160 participants, how many of them were male and how many were female?": 0.28205128205128205,
+            "The ratio of boys to girls on a sports team is 3:5. If there are 24 boys, how many girls are on the team?": 0.27272727272727276,
+            "The ratio of boys to girls in the classroom is 3 to 5. There are 48 students in the classroom. How many boys and girls are there?": 0.2647058823529412,
+            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.24324324324324323,
+            "On a shelf, there are a total of 40 books. If the ratio of fiction books to non-fiction books is 3:2, how many non-fiction books are there on the shelf?": 0.24324324324324323
+        },
+        "avg_similarity_score": 0.15348769113504243
     }
 ]
