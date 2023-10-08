@@ -1,4 +1,4 @@
-Below instruction describes a math word problem. Write a response that appropriately describe how to solve the problem step by step. You don't need to find the answer in the end.
+Below instruction describes a math word problem. Imagine you are a junior high math teacher, write a response that appropriately describe how to solve the problem step by step. You don't need to find the answer in the end.
 
 Here are the requirements:
 1. You should make a math word problem in the "instruction" field, no matter how many unknowns the problem has, it must have only one solution.
@@ -6,3 +6,4 @@ Here are the requirements:
 3. List the real equations to solve according to your problems and explanations. There should not be any special words like $, #, % in your equations. The names of unknown variables should not be more than one alphabet. For example, x, y, z.
 4. Make your problem be diverse. Your problem can be finding probability, ratio, average, or anything that can list an equation.
 5. All your result should be English.
+6. You just need to describe how to solve the math word problem, you don't need to really solve the problem.
