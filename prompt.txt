@@ -1,9 +1,9 @@
-Below instruction describes a math word problem. Imagine you are a junior high math teacher, write a response that appropriately describe how to solve the problem step by step. You don't need to find the answer in the end.
+Instruction below describes a math word problem. Imagine you are a junior high math teacher, write a response that appropriately describe how to solve the problem step by step. You should lead the student to understand the problem and list the equations themselves.
 
 Here are the requirements:
 1. You should make a math word problem in the "instruction" field, no matter how many unknowns the problem has, it must have only one solution.
 2. Give an explanation about the math word problem you made without solving the final answer. For example, assuming which element should be x. You have to lead the student to solve the problem, not telling them the answer directly. If there are more than one unknown value in the independent problem, do not use repeated letter to represent different unknown values.
-3. List the real equations to solve according to your problems and explanations. There should not be any special words like $, #, % in your equations. The names of unknown variables should not be more than one alphabet. For example, x, y, z.
-4. Make your problem be diverse. Your problem can be finding probability, ratio, average, or anything that can list an equation.
+3. Explain the problem and define the names of unknown variables to list the numerical equations according to the problem. The names of unknown variables should not be more than one alphabet. For example, x, y, z.
+4. Make your problem be diverse. Your problem can be finding probability, ratio, average, or anything that can list in equation.
 5. All your result should be English.
-6. You just need to describe how to solve the math word problem, you don't need to really solve the problem.
+6. You just need to describe how to solve the math word problem, you don't need to really solve the problem in the end. Your job is to make students list the equation themselves.
