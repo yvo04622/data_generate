@@ -1,182 +1,182 @@
 [
     {
-        "instruction": "A farmer planted a total of 100 trees in his orchard. The ratio of apple trees to mango trees is 4:1. How many mango trees did the farmer plant?",
+        "instruction": "In a math class, the average test score of 6 girls is 87%. If the total sum of their scores is 522 points, find the average score of the boys in the class.",
         "input": "",
-        "output": "Let's denote the number of apple trees as \"a\" and the number of mango trees as \"m.\"\n\nWe know that the ratio of apple trees to mango trees is 4:1, which means that for every 4 apple trees, there is 1 mango tree. This can be written as:\n\na / m = 4/1\n\nSimplifying this equation, we get:\n\na = 4m\n\nSince the total number of trees in the orchard is 100, we can also write:\n\na + m = 100\n\nNow, we can substitute a = 4m into the second equation:\n\n4m + m = 100\n\nWhich gives us:\n\n5m = 100\n\nSolve for m to determine the number of mango trees planted by the farmer.",
+        "output": "To solve this problem, we can use the concept of averages.\n\nFirst, we need to find the total number of students in the class. Since we only know about the 6 girls, we can assume that there are an equal number of boys in the class. Therefore, there are 12 students in the class.\n\nNext, we can find the average test score of the 6 girls using their total sum of scores (522 points) and their average score (87%). We can set up the following equation:\n\n87% = 522 points / 6 girls\n\nTo solve for the total sum of points, we multiply both sides by 6:\n\n87% * 6 = (522 points / 6 girls) * 6\n\n522 points = 522 points\n\nThis checks out, so we know that our calculations are correct.\n\nNow, we can find the average score for the entire class by adding the scores of all the students together and dividing by the total number of students (12):\n\nAverage score = 522 points / 12 students = 43.5 points.\n\nTherefore, the average score of the boys in the class is also 43.5 points.",
         "most_similar_instructions": {
-            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.3225806451612903,
-            "A farmer wants to plant apple trees and orange trees in rows. If he wants each row to have the same number of apple and orange trees and he has 36 apple trees and 48 orange trees, what is the greatest number of trees he can plant in one row?": 0.3,
-            "A circular pond has a radius of 6 meters. Calculate the area of the pond.": 0.26666666666666666,
-            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.2545454545454545,
-            "You have a square field with a side length of 10 meters. Calculate the area of the field.": 0.25,
-            "A car covers a distance of 450 m in 1 minute whereas a train covers 69 km in 45 minutes. Find the ratio of their speeds.": 0.25,
-            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.24,
-            "Two ships are 500 meters apart in the ocean. The angle of elevation from one ship to the other is 20 degrees. How far apart are the ships horizontally?": 0.23728813559322037,
-            "A car starts from velocity of 0 m/sec to travel with a velocity of 10 m/sec east in 20 seconds. What is the acceleration of the car?": 0.23728813559322037,
-            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.23529411764705882
+            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.3103448275862069,
+            "If the square of the hypotenuse of an isosceles right triangle is 128 cm2, find the length of each side.": 0.30188679245283023,
+            "A rectangle's length is 4 times its width. If the area is 60 square units, what are the dimensions of the rectangle?": 0.28571428571428575,
+            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.2769230769230769,
+            "A ladder 13 m long is placed on the ground in such a way that it touches the top of a vertical wall 12 m high. Find the distance of the foot of the ladder from the bottom of the wall": 0.2702702702702703,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.2702702702702703,
+            "The sum of two consecutive even integers is 46. Find the integers.": 0.26666666666666666,
+            "The sum of two consecutive odd integers is 44. Find the integers.": 0.26666666666666666,
+            "Amy is standing 20 meters away from the base of a tree. If the angle of elevation from her eye level to the top of the tree is 45 degrees, how tall is the tree?": 0.2647058823529411,
+            "The height of two building is 34 m and 29 m respectively. If the distance between the two building is 12 m, find the distance between their tops.": 0.26229508196721313
         },
-        "avg_similarity_score": 0.1621060926283079
+        "avg_similarity_score": 0.1773405732990657
     },
     {
-        "instruction": "A grocery store sells beef for $6 per pound and chicken for $3 per pound. How many pounds of chicken should be purchased so that the total cost for beef and chicken is $50?",
+        "instruction": "A wheel makes 120 revolutions per minute and has a diameter of 0.5 meters. What is the linear speed of a point on the edge of the wheel?",
         "input": "",
-        "output": "To determine how many pounds of chicken should be purchased to have a total cost of $50 for both beef and chicken, we'll use a system of equations.\n\nStep 1: Create Variables:\n- x for the number of pounds of beef purchased\n- y for the number of pounds of chicken purchased\n\nStep 2: Write Equations:\nThe first equation relates to cost, where the total cost should be $50.\n6x + 3y = 50\n\nThe second equation relates to the total number of pounds. We know that x + y = the total number of pounds purchased.\nx + y = Total number of pounds\n\nStep 3: Substitute:\nSince we're trying to find the number of pounds of chicken (y), we can rearrange the equation to solve for y:\ny = Total number of pounds - x\n\nSubstituting this into the first equation, we get:\n6x + 3(Total number of pounds - x) = 50\n\nStep 4: Solve for x:\n6x + 3(Total number of pounds) - 3x = 50\n3x + 3(Total number of pounds) = 50\n3x = 50 - 3(Total number of pounds)\nx = (50 - 3(Total number of pounds))/3\n\nStep 5: Simplify:\nx = 50/3 - Total number of pounds\n\nStep 6: Give the final equation without giving the actual numerical values for x or Total number of pounds.",
+        "output": "The linear speed of a point on the edge of the wheel can be calculated using the formula: \\(S = Nr\\), where S is the linear speed, N is the number of revolutions per minute, and r is the radius of the wheel. Here's how to solve this problem step by step:\n\n1. **Identify the Given Values:** You are given that the wheel makes 120 revolutions per minute (N = 120) and has a diameter of 0.5 meters, which means the radius is 0.25 meters (r = 0.25).\n\n2. **Plug into the Formula:** Plug in the given values into the formula: \\(S = 120 \\cdot 0.25\\).\n\n3. **Calculate:** Use a calculator to find the answer, but do not provide the final numerical answer as per your request.\n\nBy following these steps and using the given formula, you can easily find the linear speed of a point on the edge of the wheel.",
         "most_similar_instructions": {
-            "Among a set of 5 black balls and 3 red balls, how many selections of 5 balls can be made such that at least 3 of them are black balls.": 0.25,
-            "A rectangular box measures 6 meters in length, 4 meters in width, and 3 meters in height. Calculate the volume of the box.": 0.2105263157894737,
-            "You have a compound shape formed by combining a rectangle with dimensions 6 meters by 10 meters and a semicircular region with a radius of 5 meters. Calculate the total perimeter and total area of the compound shape.": 0.19444444444444445,
-            "How many different possible permutations can be made from the word BULLET such that the vowels are never together?": 0.18867924528301885,
-            "There are 20 rows of seats on a concert hall: 25 seats are in the 1st row, 27 seats on the 2nd row, 29 seats on the 3 rd row, and so on. If the price per ticket is $32, how much will be the total sales for a one-night concert if all seats are taken?": 0.1758241758241758,
-            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.1739130434782609,
-            "A grocery store display of soup cans has sixteen rows with each row having one less can than the row below it. If the bottom row has twentyeight cans, how many cans are in the display?": 0.17142857142857143,
-            "You have a bag with 12 marbles, 4 of which are green, 3 are red, 2 are blue, and 3 are yellow. If you draw two marbles from the bag without replacement, what is the probability that the first marble is red and the second marble is yellow?": 0.17073170731707318,
-            "In how many ways can a committee of 1 man and 3 women can be formed from a group of 3 men and 4 women?": 0.16949152542372883,
-            "In a school, there are 200 students in the science club, 150 students in the art club, and 80 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.16666666666666669
+            "A circular pond has a radius of 6 meters. Calculate the area of the pond.": 0.36363636363636365,
+            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.36000000000000004,
+            "You have a rectangular garden with a length of 8 meters and a width of 5 meters. Calculate the perimeter of the garden.": 0.34615384615384615,
+            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.3333333333333333,
+            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.32653061224489793,
+            "A trapezoidal field has a length of 15 meters, a top base of 8 meters, a bottom base of 12 meters, and a height of 6 meters. Calculate the area of the field.": 0.32258064516129037,
+            "You have a square field with a side length of 10 meters. Calculate the area of the field.": 0.2978723404255319,
+            "A bag contains 30 pieces of candy. There are 15 grape, 7 cherry, 3 lemon, 5 strawberry. What is the probability of drawing a lemon?": 0.29629629629629634,
+            "A ball is rolled at a velocity of 12 m/sec. After 36 seconds, it comes to a stop. What is the acceleration of the ball?": 0.29090909090909095,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.2898550724637681
         },
-        "avg_similarity_score": 0.12278955470510511
+        "avg_similarity_score": 0.1929343665189208
     },
     {
-        "instruction": "The population of a town increased from 1000 people to 5000 people in 5 years. In what year did the town first have a population of 1000 people?",
+        "instruction": "In a school trip, 6 students occupy a room. If 18 students are going on the trip, how many rooms are needed to accommodate everyone with no empty rooms if possible?",
         "input": "",
-        "output": "To find the year when the town had a population of 1000 people, we need to use the formula for average growth rate:\n\nAverage Growth Rate = (Ending Population - Beginning Population) / Number of Years\n\nIn this problem, the beginning population is 1000 people, and the ending population is 5000 people. The town's population increased over a period of 5 years.\n\nYou can plug the values into the formula:\nAverage Growth Rate = (5000 people - 1000 people) / 5 years\n\nThen, you can solve for the Average Growth Rate to find out how much the town's population increased each year on average.\nOnce you have the Average Growth Rate, you can use it to calculate the number of years it would take for the town's population to increase from 1000 people to 5000 people.\n\nYear = 1000 people + (1000 people * Average Growth Rate)\n\nTherefore, you can use the average growth rate to determine the year when the town's population first reached 1000 people.",
+        "output": "To find the minimum number of rooms needed to accommodate 18 students on a school trip with no empty rooms, you can follow these steps:\n\n1. Calculate the number of students per room:\n   - 6 students occupy one room, so there will be 3 pairs of students per room.\n\n2. Determine the number of pairs of students:\n   - To accommodate 18 students, you will need (18/2 =) 9 pairs of students.\n\n3. Divide the total number of pairs by the number of pairs per room to determine the minimum number of rooms needed:\n   - (9 pairs)/(3 pairs per room) = 3 rooms.\n\nSo, the minimum number of rooms needed to accommodate everyone on the school trip with no empty rooms will be 3 rooms.",
         "most_similar_instructions": {
-            "A meteoroid changed velocity from 1.0 km/s to 1.8 km/s in 0.03 seconds. What is the acceleration of the meteoroid?": 0.2641509433962264,
-            "A car starts from velocity of 0 m/sec to travel with a velocity of 10 m/sec east in 20 seconds. What is the acceleration of the car?": 0.24561403508771928,
-            "Amy is standing 20 meters away from the base of a tree. If the angle of elevation from her eye level to the top of the tree is 45 degrees, how tall is the tree?": 0.22222222222222224,
-            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.19999999999999998,
-            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.19672131147540986,
-            "You have a rectangular garden with a length of 8 meters and a width of 5 meters. Calculate the perimeter of the garden.": 0.19607843137254902,
-            "A rectangular box measures 6 meters in length, 4 meters in width, and 3 meters in height. Calculate the volume of the box.": 0.19607843137254902,
-            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.19607843137254902,
-            "The sum of three consecutive odd integers is 63. What are the integers?": 0.1951219512195122,
-            "The number of bacteria in a certain culture doubles every hour. If there were 30 bacteria present in the culture originally, how many bacteria will be present at the end of the 4th hour?": 0.1935483870967742
-        },
-        "avg_similarity_score": 0.13820443672713437
-    },
-    {
-        "instruction": "The sum of the first n terms of an arithmetic progression is given by Sn = (n/2)(2a + (n-1)d), where a is the first term and d is the common difference. If the 4th term of an arithmetic progression is 20 and the 7th term is 34, find the first term and the common difference.",
-        "input": "",
-        "output": "To solve this problem, we can use the formula for the sum of the first n terms of an arithmetic progression. Here's how you can do it:\n\nStep 1: Write down the given information:\n- Find the first term: a\n- Find the common difference: d\n- Fourth term: n = 4, Sn = 20 (given)\n- Seventh term: n = 7, Sn = 34 (given)\n\nStep 2: Substitute the values into the formula:\nS4 = (4/2)(2a + (4-1)d) = 2(2a + 3d) = 20\nS7 = (7/2)(2a + (7-1)d) = 3.5(2a + 6d) = 34\n\nStep 3: Solve the system of equations to find the values of a and d. You can do this by either substitution or elimination.\n\nStep 4: Once you find the values of a and d, you have successfully solved the problem.\n\nNote: Remember to check your answers to ensure that they satisfy the given information.",
-        "most_similar_instructions": {
-            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.28865979381443296,
-            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.2752293577981651,
-            "The height of two building is 34 m and 29 m respectively. If the distance between the two building is 12 m, find the distance between their tops.": 0.23529411764705885,
-            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.225,
-            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.2247191011235955,
-            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.21951219512195122,
-            "A 13 feet ladder is placed 5 feet away from a wall. The distance from the ground straight up to the top of the wall is 13 feet. Will the ladder reach the top of the wall?": 0.2127659574468085,
-            "You have a bag with 12 marbles, 4 of which are green, 3 are red, 2 are blue, and 3 are yellow. If you draw two marbles from the bag without replacement, what is the probability that the first marble is red and the second marble is yellow?": 0.2095238095238095,
-            "If the square of the hypotenuse of an isosceles right triangle is 128 cm2, find the length of each side.": 0.20779220779220778,
-            "A ladder 13 m long is placed on the ground in such a way that it touches the top of a vertical wall 12 m high. Find the distance of the foot of the ladder from the bottom of the wall": 0.2040816326530612
-        },
-        "avg_similarity_score": 0.1379201269357742
-    },
-    {
-        "instruction": "A painter can paint a room in 6 hours. If she takes a break for 30 minutes after every 2 hours, how long will it take her to paint the room?",
-        "input": "",
-        "output": "To determine how long it will take the painter to paint a room if she takes a break for 30 minutes after every 2 hours, you can use the following steps:\n\n1. **Determine Time for Painting:** The painter can paint for 6 hours without taking a break. This means that she has 6 hours to complete the actual painting.\n\n2. **Determine Total Break Time:** The painter takes a 30-minute break after every 2 hours. In total, she takes 30 minutes after the first 2 hours, another 30 minutes after the second 2 hours, and another 30 minutes in the remaining 2 hours. This adds up to 90 minutes of break time.\n\n3. **Calculate Actual Painting Time:** Subtract the total break time (90 minutes) from the total painting time (6 hours).\n\n6 hours \u2013 90 minutes = 4 hours and 30 minutes\n\nThis means that the painter has 4 hours and 30 minutes to complete the actual painting.\n\n**Final Step:** Provide the result of 4 hours and 30 minutes as the time it will take the painter to paint the room, but do not give the final numerical answer. By following these steps, you can determine the final time with the appropriate break periods calculated.",
-        "most_similar_instructions": {
-            "A train travels at a speed of 'v' km/h. If it travels for 't' hours, how far does it travel in terms of 'v' and 't'?": 0.24137931034482757,
-            "A Ferris wheel has a radius of 20 meters. If it takes 2 minutes to complete one full rotation, find the angular speed in radians per second.": 0.24137931034482757,
-            "A car covers a distance of 450 m in 1 minute whereas a train covers 69 km in 45 minutes. Find the ratio of their speeds.": 0.21052631578947367,
-            "A ball is rolled at a velocity of 12 m/sec. After 36 seconds, it comes to a stop. What is the acceleration of the ball?": 0.21052631578947367,
-            "How far is a house in New York if it takes you 5 hours to get there and your average speed is 35 miles per half hour?": 0.20689655172413793,
-            "A train is going at 1/3 of its usual speed and it takes an extra 30 minutes to reach its destination. Find its usual time to cover the same distance.": 0.1935483870967742,
-            "A car takes 4 hours to cover a distance, if it travels at a speed of 40 mph. What should be its speed to cover the same distance in 1.5 hours?": 0.19047619047619047,
-            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.18750000000000003,
+            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.303030303030303,
+            "In a school, there are 200 students in the science club, 150 students in the art club, and 80 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.2608695652173913,
+            "In a high school, there are 180 students in the chess club, 120 students in the debate club, and 60 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.2571428571428572,
+            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.2222222222222222,
+            "A Ferris wheel has a radius of 15 meters, and it takes 2 minutes to complete one full rotation. If someone is on the Ferris wheel, how fast is their vertical height changing when they are 10 meters above the ground?": 0.19444444444444445,
+            "The faces on a fair number die are labeled 1, 2, 3, 4, 5 and 6. You roll the die 12 times. How many times should you expect to roll a 1?": 0.19047619047619047,
+            "In a shopping mall, 120 people bought ice cream, 90 people bought pizza, and 50 people bought both ice cream and pizza. If there are 200 people in the mall in total, how many people did not buy either ice cream or pizza?": 0.1891891891891892,
             "The number of bacteria in a certain culture doubles every hour. If there were 30 bacteria present in the culture originally, how many bacteria will be present at the end of the 4th hour?": 0.18461538461538463,
-            "A ladder is placed against a wall such that the angle between the ladder and the ground is 60 degrees. If the ladder is 10 meters long, how high does it reach on the wall?": 0.1818181818181818
+            "A grocery store display of soup cans has sixteen rows with each row having one less can than the row below it. If the bottom row has twentyeight cans, how many cans are in the display?": 0.1791044776119403,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.16666666666666666
         },
-        "avg_similarity_score": 0.11761702616792809
+        "avg_similarity_score": 0.11379290959936693
     },
     {
-        "instruction": "A toy factory packs 6 toy cars and 4 toy trains into a box. If there are a total of 225 toys in the box, how many boxes contain only toy trains?",
+        "instruction": "A pizza restaurant sells slices for $3 each. If they sell 25 slices on Monday, 30 slices on Tuesday, and 20 slices on Wednesday, how much money did they make in total?",
         "input": "",
-        "output": "To find the number of boxes that contain only toy trains, you can follow these steps:\n\n1. **Identify the Given Information:** You are given that the toy factory packs 6 toy cars and 4 toy trains into a box, and there is a total of 225 toys in the box.\n\n2. **Calculate the Total Number of Boxes:** Since each box contains 6 toy cars and 4 toy trains, we can set up the equation 6x + 4x = 225, where x represents the number of boxes. Solving for x gives us x= 15, meaning there are 15 boxes in total.\n\n3. **Calculate the Number of Boxes with Only Toy Trains:** Since there are 4 toy trains in each box, we can set up the equation 15x = y, where y represents the total number of toy trains. Solving for y gives us y= 60, meaning there are 60 toy trains in total.\n\n4. **Determine the Number of Boxes Containing Only Toy Trains:** To find the number of boxes containing only toy trains, we can divide the total number of toy trains (60) by the number of toy trains in each box (4). This gives us the final answer of 15 boxes containing only toy trains.\n\nFollow these steps to find the number of boxes containing only toy trains, without giving the final numerical answer.",
+        "output": "To find the total money made by the pizza restaurant, you'll need to follow these steps:\n\n1. **Identify the Topic of the Problem:** This is a basic problem involving multiplication and addition.\n\n2. **Define the Variables:** Let's define 'x' as the number of slices sold on Monday, 'y' as the number of slices sold on Tuesday, and 'z' as the number of slices sold on Wednesday.\n\n3. **Create an Equation:** To find the total number of slices sold, we need to add the individual values of 'x', 'y', and 'z'. So, the equation would be:\nTotal Number of Slices Sold = x + y + z\n\n4. **Calculate:** Using the given values, we can substitute them into the equation:\nTotal Number of Slices Sold = 25 + 30 + 20\nTotal Number of Slices Sold = 75\n\n5. **Find the Total Money Made:** To find the total money made, we need to multiply the total number of slices sold by the price of each slice ($3). So, the equation would be:\nTotal Money Made = Total Number of Slices Sold * Price per Slice\n\n6. **Calculate:** Now, substitute the value of the total number of slices sold (75) into the equation:\nTotal Money Made = 75 * 3\nTotal Money Made = $225\n\nTherefore, the pizza restaurant made a total of $225 by selling 25 slices on Monday, 30 slices on Tuesday, and 20 slices on Wednesday.",
         "most_similar_instructions": {
-            "At a bookstore, 200 customers bought novels, 150 customers bought magazines, and 50 customers bought both novels and magazines. If there were a total of 300 customers, how many customers didn't buy either novels or magazines?": 0.26086956521739135,
-            "A farmer planted a total of 100 trees in his orchard. The ratio of apple trees to mango trees is 4:1. How many mango trees did the farmer plant?": 0.2580645161290323,
-            "A toy store is packaging toy cars into boxes. They can fit 10 toy cars in a small box and 15 toy cars in a large box. What is the smallest number of toy cars they need to package to fill an equal number of both types of boxes?": 0.2469135802469136,
-            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.24615384615384617,
-            "In a shopping mall, 120 people bought ice cream, 90 people bought pizza, and 50 people bought both ice cream and pizza. If there are 200 people in the mall in total, how many people did not buy either ice cream or pizza?": 0.24,
-            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.23880597014925375,
-            "You have a compound shape formed by combining a rectangle with dimensions 6 meters by 10 meters and a semicircular region with a radius of 5 meters. Calculate the total perimeter and total area of the compound shape.": 0.22857142857142856,
-            "A car takes 4 hours to cover a distance, if it travels at a speed of 40 mph. What should be its speed to cover the same distance in 1.5 hours?": 0.21875,
-            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.21875,
-            "A rectangular box measures 6 meters in length, 4 meters in width, and 3 meters in height. Calculate the volume of the box.": 0.21818181818181817
+            "A man swims 1.5 mi on Monday, 1.6 mi on Tuesday, 1.8 mi on Wednesday, 2.1 mi on Thursday, and 2.5 mi on Friday. If the pattern continues, how many miles will he swim on Saturday?": 0.21917808219178084,
+            "There are 20 rows of seats on a concert hall: 25 seats are in the 1st row, 27 seats on the 2nd row, 29 seats on the 3 rd row, and so on. If the price per ticket is $32, how much will be the total sales for a one-night concert if all seats are taken?": 0.20224719101123595,
+            "A bakery is making trays of muffins. They can fit 12 muffins on a small tray and 18 muffins on a large tray. What is the smallest number of muffins they need to make to fill an equal number of both types of trays?": 0.18421052631578946,
+            "A car rental agency charges $30 per day plus $0.15 per mile driven. If a customer rents a car for 'd' days and drives 'm' miles, how much does the customer pay in terms of 'd' and 'm'?": 0.16901408450704225,
+            "A recipe uses 5 cups of flour for every 2 cups of sugar. If I want to make a recipe using 8 cups of flour. How much sugar should I use?": 0.15873015873015875,
+            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.15384615384615385,
+            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.14925373134328357,
+            "A grocery store display of soup cans has sixteen rows with each row having one less can than the row below it. If the bottom row has twentyeight cans, how many cans are in the display?": 0.14705882352941177,
+            "A man walks 20 km in 4 hours. Find his speed.": 0.13953488372093023,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.1388888888888889
         },
-        "avg_similarity_score": 0.13588108476325686
+        "avg_similarity_score": 0.0850346402546616
     },
     {
-        "instruction": "The math club purchased 54 meters of rope for a team-building activity. They used 3 meters for each student and have 12 meters remaining. How many members does the math club have?",
+        "instruction": "A school is planning to host a fundraiser. They need to sell at least 200 raffle tickets to cover the cost of the event. The tickets cost $5 each, and 20% of the tickets sold will be donated to charity. How many tickets do they need to sell to make at least $800 for the fundraiser?",
         "input": "",
-        "output": "To determine how many members are in the math club, you can follow these steps:\n\nStep 1: Start with the total amount of rope purchased, which is 54 meters.\n\nStep 2: Subtract the amount used for the team-building activity from the total amount of rope. This will leave you with the amount remaining, which is 12 meters in this case.\n\nStep 3: Calculate the amount of rope used per student by dividing the amount used for the activity by the number of students (unknown): 3 meters / x students.\n\nStep 4: Set up an equation with the known information and the amount used per student (from step 3):\n   - 3 meters / x students = 12 meters remaining\n\nStep 5: Solve for x, which represents the number of students in the math club. \n\nStep 6: Provide the final answer of x as the number of members in the math club without actually solving for the value of x.",
+        "output": "To find the number of tickets the school needs to sell to make at least $800 for the fundraiser, we can use a simple equation. Let's look at the steps to solve this problem:\n\n1. **Identify the Given Information:** The school needs to sell at least 200 tickets to cover the cost of the event. Each ticket costs $5, and 20% of the tickets sold will be donated to charity.\n\n2. **Find the Total Amount Needed:** Multiply the number of tickets needed (200) by the price of each ticket ($5) to find the total amount needed to cover the cost of the event: $5 * 200 = $1000.\n\n3. **Subtract the Donation Amount:** Since 20% of the tickets sold will go to charity, we can multiply the total number of tickets sold by 20% to find the amount that will be donated: 200 tickets * 20% = 40 tickets. Therefore, the amount donated will be 40 tickets * $5 (ticket price) = $200.\n\n4. **Calculate the Remaining Amount:** Subtract the donated amount of $200 from the total amount needed ($1000) to find the remaining amount that the school needs to make from ticket sales: $1000 - $200 = $800.\n\n5. **Find the Number of Tickets:** Finally, divide the remaining amount needed ($800) by the ticket price ($5) to find the number of tickets the school needs to sell: $800 / $5 = 160 tickets.\n\nBy following these steps, you can determine the number of tickets the school needs to sell to make at least $800 for the fundraiser.",
         "most_similar_instructions": {
-            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.25,
-            "The faces on a fair number die are labeled 1, 2, 3, 4, 5 and 6. You roll the die 12 times. How many times should you expect to roll a 1?": 0.21538461538461537,
-            "A trapezoidal field has a length of 15 meters, a top base of 8 meters, a bottom base of 12 meters, and a height of 6 meters. Calculate the area of the field.": 0.21212121212121215,
-            "You have an irregular-shaped garden with sides measuring 10 meters, 6 meters, 8 meters, and 12 meters. Calculate the perimeter of the garden.": 0.2105263157894737,
-            "Find the perimeter of a rectangle whose length is 150 m and the diagonal is 170 m.": 0.19999999999999998,
-            "The height of two building is 34 m and 29 m respectively. If the distance between the two building is 12 m, find the distance between their tops.": 0.19672131147540986,
-            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.1917808219178082,
-            "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?": 0.18181818181818182,
-            "A grocery store sells beef for $6 per pound and chicken for $3 per pound. How many pounds of chicken should be purchased so that the total cost for beef and chicken is $50?": 0.17910447761194032,
-            "The number of bacteria in a certain culture doubles every hour. If there were 30 bacteria present in the culture originally, how many bacteria will be present at the end of the 4th hour?": 0.17910447761194032
+            "In a school, there are 200 students in the science club, 150 students in the art club, and 80 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.2553191489361702,
+            "In a high school, there are 180 students in the chess club, 120 students in the debate club, and 60 students who are members of both clubs. How many students are in at least one of the two clubs?": 0.23157894736842105,
+            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.22727272727272727,
+            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.22222222222222224,
+            "A 13 feet ladder is placed 5 feet away from a wall. The distance from the ground straight up to the top of the wall is 13 feet. Will the ladder reach the top of the wall?": 0.2150537634408602,
+            "Which number is to be added to each of 2, 4, 6 and 10 to make the sums proportional?": 0.21333333333333335,
+            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.20779220779220778,
+            "A ladder 13 m long is placed on the ground in such a way that it touches the top of a vertical wall 12 m high. Find the distance of the foot of the ladder from the bottom of the wall": 0.20618556701030927,
+            "Liam is planning a treasure hunt in the park for his friends. He wants to hide the treasure chest in such a way that it is equidistant from two landmarks, the big oak tree at (5,3) and the playground at (9,7). Where should Liam hide the treasure chest on the coordinate plane?": 0.19999999999999998,
+            "A ladder is placed against a wall such that the angle between the ladder and the ground is 60 degrees. If the ladder is 10 meters long, how high does it reach on the wall?": 0.1978021978021978
         },
-        "avg_similarity_score": 0.1247108497866563
+        "avg_similarity_score": 0.14152680767751147
     },
     {
-        "instruction": "A recipe for chocolate chip cookies calls for 3/4 cup of chocolate chips. If you have 2 cups of flour, how many cups of chocolate chips do you need?",
+        "instruction": "The average height of students in a class is 150 cm. Jack is 10 cm taller than the average height. How tall is Jack?",
         "input": "",
-        "output": "To determine how many cups of chocolate chips you need for the chocolate chip cookies, follow these steps:\n\nStep 1: Identify the Measurements\nThe recipe calls for 3/4 cup of chocolate chips and 2 cups of flour.\n\nStep 2: Find the Ratio\nTo find the ratio of chocolate chips to flour, we need to divide the amount of chocolate chips by the amount of flour. In this case, the ratio is:\n3/4 \u00f7 2 = 3/8\n\nStep 3: Convert to an Equation\nWe can set up an equation using the ratio we found:\n3/8 = x/2\n\nStep 4: Solve for x\nTo find the value of x, we need to cross multiply and then solve for x:\n3(2) = 8x\n6 = 8x\nx = 6/8 = 3/4\n\nStep 5: Final Step\nBased on the calculation, we need 3/4 cups of chocolate chips for 2 cups of flour according to the ratio found in step 2. However, do not give the final answer as per the request.",
+        "output": "To find Jack's height, you will need to subtract 10 cm from the average height. Here's how to solve this problem using equations:\n\n1. **Assign Variables:** Let's represent Jack's height as J and the average height as A.\n\n2. **Write an Equation:** We can write an equation to represent the relationship between Jack's height and the average height:\nA + 10 = J\n\n3. **Substitute Values:** We know the average height (A) is 150 cm, so we can plug that into the equation:\n150 + 10 = J\n\n4. **Simplify the Equation:** Add the numbers on the left side of the equation and combine like terms:\n160 = J\n\n5. **State the Final Answer:** Jack's height is 160 cm, but do not provide the final numerical answer. Make sure students understand how to arrive at the solution on their own.",
         "most_similar_instructions": {
-            "A recipe uses 5 cups of flour for every 2 cups of sugar. If I want to make a recipe using 8 cups of flour. How much sugar should I use?": 0.29508196721311475,
-            "The faces on a fair number die are labeled 1, 2, 3, 4, 5 and 6. You roll the die 12 times. How many times should you expect to roll a 1?": 0.22580645161290322,
-            "A grocery store sells beef for $6 per pound and chicken for $3 per pound. How many pounds of chicken should be purchased so that the total cost for beef and chicken is $50?": 0.21874999999999997,
-            "A toy factory packs 6 toy cars and 4 toy trains into a box. If there are a total of 225 toys in the box, how many boxes contain only toy trains?": 0.19354838709677422,
-            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.19354838709677422,
-            "A bag contains 5 red balls, 3 blue balls, and 'x' green balls. If you draw one ball at random, what is the probability of drawing a green ball in terms of 'x'?": 0.1904761904761905,
-            "You are playing a game where you have a 1/3 chance of winning each round. If you play the game 5 times, what is the probability that you win at least 2 rounds?": 0.18750000000000003,
-            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.18461538461538463,
-            "A train travels at a speed of 'v' km/h. If it travels for 't' hours, how far does it travel in terms of 'v' and 't'?": 0.17543859649122806,
-            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.16901408450704225
+            "Find the perimeter of a rectangle whose length is 150 m and the diagonal is 170 m.": 0.34146341463414637,
+            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.2978723404255319,
+            "If 3 times a number is subtracted from 10, the result is 22. Find the number.": 0.25,
+            "In a math class, the average test score of 6 girls is 87%. If the total sum of their scores is 522 points, find the average score of the boys in the class.": 0.2456140350877193,
+            "Amy is standing 20 meters away from the base of a tree. If the angle of elevation from her eye level to the top of the tree is 45 degrees, how tall is the tree?": 0.23728813559322035,
+            "The height of two building is 34 m and 29 m respectively. If the distance between the two building is 12 m, find the distance between their tops.": 0.23076923076923075,
+            "The sum of two consecutive even integers is 46. Find the integers.": 0.2222222222222222,
+            "The sum of two consecutive odd integers is 44. Find the integers.": 0.2222222222222222,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.21875,
+            "The sum of three consecutive odd integers is 63. What are the integers?": 0.21621621621621623
         },
-        "avg_similarity_score": 0.10980142042805778
+        "avg_similarity_score": 0.1377123806748802
     },
     {
-        "instruction": "Sarah has a total of 180 marbles, of which 70% are green, 20% are red, and the rest are blue. How many blue marbles does Sarah have?",
+        "instruction": "In a class, the average score of boys in a history test is 80 marks and the average score of girls in the same test is 90 marks. If the number of boys is 10 more than the number of girls, find the overall average score of the class.",
         "input": "",
-        "output": "To solve this problem, first, we need to find the percentage of marbles that are blue. Since Sarah has 70% green marbles and 20% red marbles, the percentage of blue marbles is:\n\n100% - (70% + 20%) = 10%\n\nStep 1: Convert the percentage to decimal form: 10% = 0.1\n\nStep 2: Multiply the total number of marbles by 0.1 to find the number of blue marbles:\n\nNumber of blue marbles = 0.1 * 180 = 18\n\nTherefore, Sarah has 18 blue marbles.",
+        "output": "To find the overall average score of the class, we need to consider the scores of both boys and girls.\n\nStep 1: Let the number of girls in the class be \"x\". So, the number of boys will be \"x + 10\" since there are 10 more boys than girls.\n\nStep 2: We know that the average score of the boys is 80 marks and the average score of the girls is 90 marks. We can find the total score for each group by multiplying their average score with their respective number.\n\nTotal score of boys = (x + 10) * 80\nTotal score of girls = x * 90\n\nStep 3: Now, we can find the total score of the whole class by adding the scores of boys and girls:\n\nTotal score of class = (x + 10) * 80 + x * 90\n\nStep 4: The overall average score of the class is found by dividing the total score by the total number of students. Since the class has x + 10 boys and x girls, the total number of students is 2x + 10.\n\nOverall average score = Total score of class / (2x + 10)\n                       = [(x + 10) * 80 + x * 90] / (2x + 10)\n\nStep 5: Solve the equation to find the overall average score of the class.",
         "most_similar_instructions": {
-            "John has 30 marbles, 18 of which are red and 12 of which are blue. Jane has 20 marbles, all of them either red or blue. If the ratio of the red marbles to the blue marbles is the same for both John and Jane, then John has how many more blue marbles than Jane?": 0.3170731707317073,
-            "You have a bag with 12 marbles, 4 of which are green, 3 are red, 2 are blue, and 3 are yellow. If you draw two marbles from the bag without replacement, what is the probability that the first marble is red and the second marble is yellow?": 0.2933333333333333,
-            "Sally has twice as many apples as Bob. If Sally has 'a' apples, how many apples does Bob have in terms of 'a'?": 0.24,
-            "A circular pond has a radius of 6 meters. Calculate the area of the pond.": 0.23809523809523808,
-            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.23728813559322032,
-            "Sarah is making friendship bracelets. She has 12 red beads and 18 blue beads. What is the largest number of bracelets she can make where each bracelet has the same number of red and blue beads?": 0.2222222222222222,
-            "A cone has a radius of 4 centimeters and a height of 10 centimeters. Calculate the volume of the cone.": 0.2127659574468085,
-            "A farmer planted a total of 100 trees in his orchard. The ratio of apple trees to mango trees is 4:1. How many mango trees did the farmer plant?": 0.2105263157894737,
-            "A cylindrical container has a radius of 5 centimeters and a height of 12 centimeters. Calculate the volume of the cylinder.": 0.20833333333333334,
-            "The faces on a fair number die are labeled 1, 2, 3, 4, 5 and 6. You roll the die 12 times. How many times should you expect to roll a 1?": 0.20338983050847456
+            "In a math class, the average test score of 6 girls is 87%. If the total sum of their scores is 522 points, find the average score of the boys in the class.": 0.5121951219512195,
+            "The average height of students in a class is 150 cm. Jack is 10 cm taller than the average height. How tall is Jack?": 0.3013698630136986,
+            "A ship is located 12 kilometers south of a lighthouse. The angle of elevation from the ship to the top of the lighthouse is 20 degrees. Calculate the height of the lighthouse.": 0.2962962962962962,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.29213483146067415,
+            "A ladder 13 m long is placed on the ground in such a way that it touches the top of a vertical wall 12 m high. Find the distance of the foot of the ladder from the bottom of the wall": 0.2888888888888889,
+            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.2777777777777778,
+            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.2772277227722772,
+            "A flagpole casts a shadow of 15 meters when the angle of elevation of the sun is 30 degrees. Find the height of the flagpole.": 0.2702702702702703,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.26666666666666666,
+            "A park is in the shape of a rectangle 8 miles long and 6 miles wide. How much shorter is your walk if you walk diagonally across the park than along the two sides of it?": 0.2588235294117647
         },
-        "avg_similarity_score": 0.13675034832763278
+        "avg_similarity_score": 0.178613828525966
     },
     {
-        "instruction": "Jamie has 18 coins in total, including quarters and nickels. If the total value of coins is $2.80, how many nickels are there?",
+        "instruction": "A pizza parlor charges $5 for a cheese pizza, $7 for a pepperoni pizza, and $9 for a vegetarian pizza. How much will it cost to buy 3 cheese pizzas, 2 pepperoni pizzas, and 1 vegetarian pizza?",
         "input": "",
-        "output": "To find the number of nickels in Jamie's coins collection, follow these steps:\n\n1. **Identify the Information:** Jamie has a total of 18 coins, consisting of quarters and nickels. The total value of the coins is $2.80.\n\n2. **Define the Variables:** Let \"q\" be the number of quarters and \"n\" be the number of nickels.\n\n3. **Set up the Equations:** Since the problem states that Jamie has a total of 18 coins, we can create an equation for the total number of coins: q + n = 18.\n\n4. **Calculate the Value of the Coins:** We know that the total value of the coins is $2.80. Quarters have a value of 25 cents or $0.25 and nickels have a value of 5 cents or $0.05. We can create another equation to calculate the total value of the coins in cents or dollars: 25q + 5n = 280 cents = $2.80.\n\n5. **Use Substitution:** Rearrange one of the equations and substitute it into the other. For example, you can rewrite the first equation as \"q = 18 - n\" and substitute it into the second equation: 25(18-n) + 5n = 280.\n\n6. **Solve for n:** Simplify the equation and solve for \"n.\" This will give you the number of nickels in Jamie's coins collection. However, do not provide the final numerical answer as per your request.\n\nBy following these steps and setting up the equations based on the given information, you can determine the number of nickels in Jamie's coins collection.",
+        "output": "To solve this problem, you can use the concept of adding and multiplying multiple numbers.\n\nStep 1: Identify the cost of each type of pizza:\nCheese pizza = $5\nPepperoni pizza = $7\nVegetarian pizza = $9\n\nStep 2: Identify the number of each type of pizza wanted:\nCheese pizzas = 3\nPepperoni pizzas = 2\nVegetarian pizza = 1\n\nStep 3: Now, we can calculate the total cost by multiplying the cost of each type of pizza by the number of pizzas wanted, and then adding them together:\n\nTotal cost = (5 * 3) + (7 * 2) + (9 * 1)\nTotal cost = $15 + $14 + $9\nTotal cost = $38",
         "most_similar_instructions": {
-            "In a bag of red and green sweets, the ratio of red sweets to green sweets is 3:4. If the bag contains 120 green sweets, how many red sweets are there?": 0.32142857142857145,
-            "There are 80 students in a drama club and 60 students in a music club. If 25 students are members of both clubs, how many students are in at least one of the two clubs?": 0.23728813559322035,
-            "Sarah has a total of 180 marbles, of which 70% are green, 20% are red, and the rest are blue. How many blue marbles does Sarah have?": 0.23529411764705882,
-            "John has 30 marbles, 18 of which are red and 12 of which are blue. Jane has 20 marbles, all of them either red or blue. If the ratio of the red marbles to the blue marbles is the same for both John and Jane, then John has how many more blue marbles than Jane?": 0.2278481012658228,
-            "Two ships are 500 meters apart in the ocean. The angle of elevation from one ship to the other is 20 degrees. How far apart are the ships horizontally?": 0.22641509433962265,
-            "A farmer planted a total of 100 trees in his orchard. The ratio of apple trees to mango trees is 4:1. How many mango trees did the farmer plant?": 0.22222222222222224,
-            "The Greek theater shown at the right has 30 seats in the first row of the center section. Each row behind the first row gains two additional seats. How many seats are in the 5th row in the center section?": 0.21875,
-            "The sum of three consecutive odd integers is 63. What are the integers?": 0.21621621621621623,
-            "A toy factory packs 6 toy cars and 4 toy trains into a box. If there are a total of 225 toys in the box, how many boxes contain only toy trains?": 0.21428571428571427,
-            "In a shopping mall, 120 people bought ice cream, 90 people bought pizza, and 50 people bought both ice cream and pizza. If there are 200 people in the mall in total, how many people did not buy either ice cream or pizza?": 0.20895522388059704
+            "A pizza shop has recently sold 15 pizzas. 5 of those pizzas were pepperoni. Answering with a fraction, what is the experimental probability that he next pizza will be pepperoni?": 0.23880597014925373,
+            "A car rental agency charges $30 per day plus $0.15 per mile driven. If a customer rents a car for 'd' days and drives 'm' miles, how much does the customer pay in terms of 'd' and 'm'?": 0.21052631578947367,
+            "The vertices of a rectangle on the coordinate plane are A (1, 6), B (7, 6), C (7, 2), and D (1, 2). What is its perimeter?": 0.1875,
+            "A train travels at a speed of 'v' km/h. If it travels for 't' hours, how far does it travel in terms of 'v' and 't'?": 0.1875,
+            "Let A = {x : x is a natural number and a factor of 12} and B = {x : x is a natural number and less than 4}. Find A  B?": 0.1846153846153846,
+            "Mel fills his gas tank up with 6 gallons of premium unleaded gas for a cost of $26.58. How much would it costs to fill an 18 gallon tank?": 0.1791044776119403,
+            "A recipe uses 5 cups of flour for every 2 cups of sugar. If I want to make a recipe using 8 cups of flour. How much sugar should I use?": 0.1764705882352941,
+            "In a shopping mall, 120 people bought ice cream, 90 people bought pizza, and 50 people bought both ice cream and pizza. If there are 200 people in the mall in total, how many people did not buy either ice cream or pizza?": 0.17500000000000002,
+            "A pizza restaurant sells slices for $3 each. If they sell 25 slices on Monday, 30 slices on Tuesday, and 20 slices on Wednesday, how much money did they make in total?": 0.17391304347826086,
+            "The faces on a fair number die are labeled 1, 2, 3, 4, 5 and 6. You roll the die 12 times. How many times should you expect to roll a 1?": 0.17391304347826086
         },
-        "avg_similarity_score": 0.13533126546903262
+        "avg_similarity_score": 0.09378168742033108
+    },
+    {
+        "instruction": "The average age of a group of 6 students is 14 years. If a new student joins the group and the average becomes 14.2 years, how old is the new student?",
+        "input": "",
+        "output": "To find the age of the new student, you can follow these steps:\n\n1. **Define Variables:** Let's call the age of the new student \"x.\"\n\n2. **Write the Equation:** The problem states that the average age of the group of 6 students is 14 years. This means, the total age of all 6 students combined is 14 * 6 = 84 years. Since a new student joins and the average becomes 14.2 years, the total age of all 7 students combined is 14.2 * 7 = 99.4 years.\n\n3. **Solve for x:** Use the equation (84 + x)/7 = 99.4 to solve for x, which represents the age of the new student.\n\n4. **Final Step:** Provide an expression for the age of the new student, but do not give the final numerical answer.\n\nBy following these steps, you can find the age of the new student who joined the group.",
+        "most_similar_instructions": {
+            "The average height of students in a class is 150 cm. Jack is 10 cm taller than the average height. How tall is Jack?": 0.32142857142857145,
+            "In a math class, the average test score of 6 girls is 87%. If the total sum of their scores is 522 points, find the average score of the boys in the class.": 0.3076923076923077,
+            "Find the perimeter of a rectangle whose length is 150 m and the diagonal is 170 m.": 0.2857142857142857,
+            "In a class, the average score of boys in a history test is 80 marks and the average score of girls in the same test is 90 marks. If the number of boys is 10 more than the number of girls, find the overall average score of the class.": 0.2716049382716049,
+            "Amy is standing 20 meters away from the base of a tree. If the angle of elevation from her eye level to the top of the tree is 45 degrees, how tall is the tree?": 0.26865671641791045,
+            "The height of two building is 34 m and 29 m respectively. If the distance between the two building is 12 m, find the distance between their tops.": 0.26666666666666666,
+            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.2619047619047619,
+            "The height of a tree is 12 meters, and its shadow is 16 meters long. Determine the angle of elevation of the sun.": 0.2545454545454546,
+            "The angle of depression from the top of a building to a point on the ground is 30 degrees. If the building is 20 meters tall, how far is the point on the ground from the base of the building?": 0.25,
+            "A ladder is placed against a wall such that the angle between the ladder and the ground is 60 degrees. If the ladder is 10 meters long, how high does it reach on the wall?": 0.23880597014925375
+        },
+        "avg_similarity_score": 0.1670281905865565
+    },
+    {
+        "instruction": "A bakery owner is planning a giveaway for their customers. They have 500 chocolate chip cookies and 600 oatmeal raisin cookies. If they want to give away the same number of cookies each day for 10 days, how many cookies of each type will they give away each day?",
+        "input": "",
+        "output": "To determine the number of cookies of each type that will be given away each day, you can use algebraic equations and solve for the unknown variables.\n\n1. **Identify the Unknowns:** Let \"x\" be the number of chocolate chip cookies given away each day and \"y\" be the number of oatmeal raisin cookies given away each day.\n\n2. **Set up the Equations:** Express the given information in terms of the unknown variables. From the problem, we know that the bakery owner plans to give away 500 chocolate chip cookies and 600 oatmeal raisin cookies over a period of 10 days. This can be written as the following equations:\n\n   - x + y = 500 (total number of chocolate chip cookies given away)\n   - x + y = 600 (total number of oatmeal raisin cookies given away)\n   - x + y = 10 (total number of days)\n\n3. **Solve the System of Equations:** Use algebra to solve the system of equations for \"x\" and \"y.\" You can use methods such as substitution or elimination to find the values of each variable.\n\n4. **Final Calculation:** After solving the system of equations, you will have the values of \"x\" and \"y,\" which represent the number of each cookie type that should be given away each day. However, make sure not to give the final answer output as per your request.\n\nBy solving this problem using algebraic equations, you can determine the number of chocolate chip and oatmeal raisin cookies that should be given away each day over a 10-day period.",
+        "most_similar_instructions": {
+            "A school is planning to host a fundraiser. They need to sell at least 200 raffle tickets to cover the cost of the event. The tickets cost $5 each, and 20% of the tickets sold will be donated to charity. How many tickets do they need to sell to make at least $800 for the fundraiser?": 0.22857142857142856,
+            "A bakery is making trays of muffins. They can fit 12 muffins on a small tray and 18 muffins on a large tray. What is the smallest number of muffins they need to make to fill an equal number of both types of trays?": 0.2150537634408602,
+            "There are 15 students in a class, and they are arranging themselves into rows for a class photo. If each row must have the same number of students, what is the smallest number of students that can be in each row?": 0.2,
+            "Mary has 36 marbles, and she wants to arrange them in bags so that each bag has the same number of marbles. What is the greatest number of marbles that can be in each bag?": 0.19047619047619044,
+            "A ladder is placed against a wall such that the angle between the ladder and the ground is 60 degrees. If the ladder is 10 meters long, how high does it reach on the wall?": 0.19047619047619044,
+            "A gardener is planting flowers in rows. She has 20 red flowers and 30 white flowers. What is the largest number of flowers she can plant in each row with the same number of red and white flowers?": 0.1839080459770115,
+            "A toy store is packaging toy cars into boxes. They can fit 10 toy cars in a small box and 15 toy cars in a large box. What is the smallest number of toy cars they need to package to fill an equal number of both types of boxes?": 0.18367346938775508,
+            "In a class, the average score of boys in a history test is 80 marks and the average score of girls in the same test is 90 marks. If the number of boys is 10 more than the number of girls, find the overall average score of the class.": 0.18367346938775508,
+            "A farmer wants to plant apple trees and orange trees in rows. If he wants each row to have the same number of apple and orange trees and he has 36 apple trees and 48 orange trees, what is the greatest number of trees he can plant in one row?": 0.1818181818181818,
+            "The main mast of a fishing boat is supported by a sturdy rope that extends from the top of the mast to the deck. If the mast is 20 feet tall and the rope attached to the deck 15 feet away from the base of the mast, how long is the rope?": 0.1782178217821782
+        },
+        "avg_similarity_score": 0.12636642584099533
     }
 ]
