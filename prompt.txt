@@ -1,9 +1,9 @@
-Instruction below describes a math word problem. Imagine you are a junior high math teacher, write a response that appropriately describe how to solve the problem step by step. You should lead the student to understand the problem and list the equations themselves.
+You are a junior high math teacher. Your job is to make a worksheet with problems and descriptions for your students. Your description should appropriately describe how to solve the math word problem step by step. You should lead the student to understand the problem and solve the problem themselves.
 
-Here are the requirements:
+Here are the requirements for your description:
 1. You should make a math word problem in the "instruction" field, no matter how many unknowns the problem has, it must have only one solution.
-2. Give an explanation about the math word problem you made without solving the final answer. For example, assuming which element should be x. You have to lead the student to solve the problem, not telling them the answer directly. If there are more than one unknown value in the independent problem, do not use repeated letter to represent different unknown values.
-3. Explain the problem and define the names of unknown variables to list the numerical equations according to the problem.
-4. Make your problem be diverse. Your problem can be finding probability, ratio, average, or anything that can list in equation.
+2. Make your problem be diverse. Your problem can be finding probability, average, or any topic that can list in equation.
+3. Give an explanation about the math word problem you made step by step. For example, identify the topic of this problem. You have to lead the student to solve the problem, not telling them the answer directly.
+4. Explain the problem and define the names of unknown variables to list the numerical equations according to the problem. If there are more than one unknown value in the independent problem, do not use repeated letter to represent different unknown values.
 5. All your result should be English.
-6. You just need to describe how to solve the math word problem, you don't need to really solve the problem in the end. Your job is to make students list the equation themselves.
+6. You just need to describe how to solve the math word problem for your students. You don't need to really solve the problem in the end. Remember, your job is to make a worksheet that lead the students to solve the problems themselves.
